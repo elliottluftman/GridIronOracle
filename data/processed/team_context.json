@@ -1,0 +1,1356 @@
+{
+  "meta": {
+    "season": 2025,
+    "week": 18,
+    "updated_at": "2026-02-18T15:52:13.806331+00:00",
+    "injury_source": "csv",
+    "player_form_source": "csv",
+    "scoring_scale": "0-100 (higher is better except injury_impact_score)"
+  },
+  "teams": {
+    "ARI": {
+      "team": "ARI",
+      "injury_impact_score": 25.4,
+      "qb_availability_score": 59.4,
+      "offense_health_score": 61.6,
+      "defense_health_score": 100.0,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 65.2,
+      "trend_score": 53.3,
+      "critical_absences": [
+        {
+          "player": "Kyler Murray",
+          "position": "QB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Greg Dortch",
+          "position": "WR",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Marvin Harrison Jr.",
+          "position": "WR",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Garrett Williams",
+          "position": "DB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "James Conner",
+          "position": "RB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "ATL": {
+      "team": "ATL",
+      "injury_impact_score": 26.3,
+      "qb_availability_score": 45.0,
+      "offense_health_score": 70.4,
+      "defense_health_score": 95.7,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 71.9,
+      "trend_score": 54.1,
+      "critical_absences": [
+        {
+          "player": "Michael Penix Jr.",
+          "position": "QB",
+          "status": "DOUBTFUL",
+          "risk": "MEDIUM"
+        },
+        {
+          "player": "Emory Jones",
+          "position": "QB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Kaleb McGary",
+          "position": "OL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Mike Hughes",
+          "position": "DB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Zach Harrison",
+          "position": "DL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "BAL": {
+      "team": "BAL",
+      "injury_impact_score": 14.4,
+      "qb_availability_score": 90.5,
+      "offense_health_score": 85.0,
+      "defense_health_score": 94.8,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 75.7,
+      "trend_score": 69.2,
+      "critical_absences": [
+        {
+          "player": "Cooper Rush",
+          "position": "QB",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Rashod Bateman",
+          "position": "WR",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Nnamdi Madubuike",
+          "position": "DL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Teddye Buchanan",
+          "position": "LB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Dayton Wade",
+          "position": "WR",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "BUF": {
+      "team": "BUF",
+      "injury_impact_score": 14.0,
+      "qb_availability_score": 100.0,
+      "offense_health_score": 81.9,
+      "defense_health_score": 97.8,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 72.6,
+      "trend_score": 64.0,
+      "critical_absences": [
+        {
+          "player": "DaQuan Jones",
+          "position": "DL",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Ed Oliver",
+          "position": "DL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Taylor Rapp",
+          "position": "DB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Tyler Bass",
+          "position": "K",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Damar Hamlin",
+          "position": "DB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "CAR": {
+      "team": "CAR",
+      "injury_impact_score": 15.5,
+      "qb_availability_score": 100.0,
+      "offense_health_score": 83.6,
+      "defense_health_score": 93.8,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 65.6,
+      "trend_score": 36.1,
+      "critical_absences": [
+        {
+          "player": "Robert Hunt",
+          "position": "OL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Trevin Wallace",
+          "position": "LB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Ja'Tavion Sanders",
+          "position": "TE",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Brady Christensen",
+          "position": "OL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Corey Thornton",
+          "position": "DB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "CHI": {
+      "team": "CHI",
+      "injury_impact_score": 17.4,
+      "qb_availability_score": 90.5,
+      "offense_health_score": 80.3,
+      "defense_health_score": 96.0,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 77.6,
+      "trend_score": 30.9,
+      "critical_absences": [
+        {
+          "player": "Case Keenum",
+          "position": "QB",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Rome Odunze",
+          "position": "WR",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Nick McCloud",
+          "position": "DB",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Braxton Jones",
+          "position": "OL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Dayo Odeyingbo",
+          "position": "DL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "CIN": {
+      "team": "CIN",
+      "injury_impact_score": 13.9,
+      "qb_availability_score": 90.5,
+      "offense_health_score": 81.9,
+      "defense_health_score": 97.8,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 80.8,
+      "trend_score": 86.2,
+      "critical_absences": [
+        {
+          "player": "Jake Browning",
+          "position": "QB",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Charlie Jones",
+          "position": "WR",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Joseph Ossai",
+          "position": "DL",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Daijahn Anthony",
+          "position": "DB",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Cordell Volson",
+          "position": "OL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "CLE": {
+      "team": "CLE",
+      "injury_impact_score": 22.5,
+      "qb_availability_score": 76.3,
+      "offense_health_score": 72.8,
+      "defense_health_score": 89.8,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 53.8,
+      "trend_score": 65.8,
+      "critical_absences": [
+        {
+          "player": "Deshaun Watson",
+          "position": "QB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "DeAndre Carter",
+          "position": "WR",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Carson Schwesinger",
+          "position": "LB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Ethan Pocic",
+          "position": "OL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Jack Conklin",
+          "position": "OL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "DAL": {
+      "team": "DAL",
+      "injury_impact_score": 14.1,
+      "qb_availability_score": 100.0,
+      "offense_health_score": 82.1,
+      "defense_health_score": 96.2,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 70.0,
+      "trend_score": 71.9,
+      "critical_absences": [
+        {
+          "player": "DeMarvion Overshown",
+          "position": "LB",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Shavon Revel Jr.",
+          "position": "DB",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "DaRon Bland",
+          "position": "DB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Javonte Williams",
+          "position": "RB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Ajani Cornelius",
+          "position": "OL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "DEN": {
+      "team": "DEN",
+      "injury_impact_score": 16.8,
+      "qb_availability_score": 100.0,
+      "offense_health_score": 79.9,
+      "defense_health_score": 96.7,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 69.1,
+      "trend_score": 46.9,
+      "critical_absences": [
+        {
+          "player": "Brandon Jones",
+          "position": "DB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "J.K. Dobbins",
+          "position": "RB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Luke Wattenberg",
+          "position": "OL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Michael Burton",
+          "position": "RB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Karene Reid",
+          "position": "LB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "DET": {
+      "team": "DET",
+      "injury_impact_score": 8.5,
+      "qb_availability_score": 100.0,
+      "offense_health_score": 91.3,
+      "defense_health_score": 95.1,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 78.6,
+      "trend_score": 54.6,
+      "critical_absences": [
+        {
+          "player": "Alex Anzalone",
+          "position": "LB",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Alim McNeill",
+          "position": "DL",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Penei Sewell",
+          "position": "OL",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Thomas Harper",
+          "position": "DB",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Kayode Awosika",
+          "position": "OL",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "GB": {
+      "team": "GB",
+      "injury_impact_score": 19.8,
+      "qb_availability_score": 100.0,
+      "offense_health_score": 76.1,
+      "defense_health_score": 93.8,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 70.9,
+      "trend_score": 50.2,
+      "critical_absences": [
+        {
+          "player": "Savion Williams",
+          "position": "WR",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Devonte Wyatt",
+          "position": "DL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Elgton Jenkins",
+          "position": "OL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Micah Parsons",
+          "position": "LB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Tucker Kraft",
+          "position": "TE",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "HOU": {
+      "team": "HOU",
+      "injury_impact_score": 12.4,
+      "qb_availability_score": 90.5,
+      "offense_health_score": 82.8,
+      "defense_health_score": 97.8,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 70.3,
+      "trend_score": 58.6,
+      "critical_absences": [
+        {
+          "player": "Graham Mertz",
+          "position": "QB",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Jaylen Reed",
+          "position": "DB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Jake Hansen",
+          "position": "LB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Jaylin Smith",
+          "position": "DB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Jimmie Ward",
+          "position": "DB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "IND": {
+      "team": "IND",
+      "injury_impact_score": 27.8,
+      "qb_availability_score": 45.0,
+      "offense_health_score": 65.5,
+      "defense_health_score": 97.8,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 56.9,
+      "trend_score": 55.8,
+      "critical_absences": [
+        {
+          "player": "Daniel Jones",
+          "position": "QB",
+          "status": "DOUBTFUL",
+          "risk": "MEDIUM"
+        },
+        {
+          "player": "Anthony Richardson",
+          "position": "QB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Anthony Gould",
+          "position": "WR",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Braden Smith",
+          "position": "OL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Charvarius Ward",
+          "position": "DB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "JAX": {
+      "team": "JAX",
+      "injury_impact_score": 11.5,
+      "qb_availability_score": 100.0,
+      "offense_health_score": 88.4,
+      "defense_health_score": 95.7,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 79.8,
+      "trend_score": 50.2,
+      "critical_absences": [
+        {
+          "player": "Patrick Mekari",
+          "position": "OL",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Keith Taylor",
+          "position": "DB",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Emmanuel Ogbah",
+          "position": "DL",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Maason Smith",
+          "position": "DL",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Jourdan Lewis",
+          "position": "DB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "KC": {
+      "team": "KC",
+      "injury_impact_score": 34.1,
+      "qb_availability_score": 45.0,
+      "offense_health_score": 56.8,
+      "defense_health_score": 96.0,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 59.7,
+      "trend_score": 58.8,
+      "critical_absences": [
+        {
+          "player": "Patrick Mahomes",
+          "position": "QB",
+          "status": "DOUBTFUL",
+          "risk": "MEDIUM"
+        },
+        {
+          "player": "Gardner Minshew",
+          "position": "QB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Nikko Remigio",
+          "position": "WR",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Rashee Rice",
+          "position": "WR",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Jawaan Taylor",
+          "position": "OL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "LAC": {
+      "team": "LAC",
+      "injury_impact_score": 18.6,
+      "qb_availability_score": 73.0,
+      "offense_health_score": 81.3,
+      "defense_health_score": 93.8,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 66.2,
+      "trend_score": 63.0,
+      "critical_absences": [
+        {
+          "player": "Justin Herbert",
+          "position": "QB",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Denzel Perryman",
+          "position": "LB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Joe Alt",
+          "position": "OL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Rashawn Slater",
+          "position": "OL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Junior Colson",
+          "position": "LB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "LAR": {
+      "team": "LAR",
+      "injury_impact_score": 8.4,
+      "qb_availability_score": 100.0,
+      "offense_health_score": 90.9,
+      "defense_health_score": 98.8,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 90.9,
+      "trend_score": 47.6,
+      "critical_absences": [
+        {
+          "player": "Darious Williams",
+          "position": "DB",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Kevin Dotson",
+          "position": "OL",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Davante Adams",
+          "position": "WR",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Josh Wallace",
+          "position": "DB",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Terrance Ferguson",
+          "position": "TE",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "LV": {
+      "team": "LV",
+      "injury_impact_score": 19.6,
+      "qb_availability_score": 73.0,
+      "offense_health_score": 71.9,
+      "defense_health_score": 98.8,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 53.1,
+      "trend_score": 52.0,
+      "critical_absences": [
+        {
+          "player": "Geno Smith",
+          "position": "QB",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Adam Butler",
+          "position": "DL",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Jackson Powers-Johnson",
+          "position": "OL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Jeremy Chinn",
+          "position": "DB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Kolton Miller",
+          "position": "OL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "MIA": {
+      "team": "MIA",
+      "injury_impact_score": 14.0,
+      "qb_availability_score": 100.0,
+      "offense_health_score": 80.7,
+      "defense_health_score": 98.8,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 69.7,
+      "trend_score": 66.8,
+      "critical_absences": [
+        {
+          "player": "Kader Kohou",
+          "position": "DB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Darren Waller",
+          "position": "TE",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Jason Sanders",
+          "position": "K",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Dee Eskridge",
+          "position": "WR",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Benito Jones",
+          "position": "DL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "MIN": {
+      "team": "MIN",
+      "injury_impact_score": 20.4,
+      "qb_availability_score": 59.4,
+      "offense_health_score": 79.1,
+      "defense_health_score": 96.0,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 68.1,
+      "trend_score": 48.8,
+      "critical_absences": [
+        {
+          "player": "Myles Price",
+          "position": "WR",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "T.J. Hockenson",
+          "position": "TE",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Dwight McGlothern",
+          "position": "DB",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Carson Wentz",
+          "position": "QB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Christian Darrisaw",
+          "position": "OL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "NE": {
+      "team": "NE",
+      "injury_impact_score": 10.0,
+      "qb_availability_score": 90.5,
+      "offense_health_score": 84.4,
+      "defense_health_score": 100.0,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 86.1,
+      "trend_score": 52.1,
+      "critical_absences": [
+        {
+          "player": "Tommy DeVito",
+          "position": "QB",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Khyiris Tonga",
+          "position": "DL",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Alex Austin",
+          "position": "DB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Brock Lampe",
+          "position": "RB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Joshua Farmer",
+          "position": "DL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "NO": {
+      "team": "NO",
+      "injury_impact_score": 16.9,
+      "qb_availability_score": 100.0,
+      "offense_health_score": 73.8,
+      "defense_health_score": 100.0,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 73.8,
+      "trend_score": 52.0,
+      "critical_absences": [
+        {
+          "player": "Erik McCoy",
+          "position": "OL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Julian Blackmon",
+          "position": "DB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Kendre Miller",
+          "position": "RB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Devaughn Vele",
+          "position": "WR",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Mason Tipton",
+          "position": "WR",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "NYG": {
+      "team": "NYG",
+      "injury_impact_score": 21.3,
+      "qb_availability_score": 100.0,
+      "offense_health_score": 73.3,
+      "defense_health_score": 91.9,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 73.5,
+      "trend_score": 61.2,
+      "critical_absences": [
+        {
+          "player": "Malik Nabers",
+          "position": "WR",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Andrew Thomas",
+          "position": "OL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Cam Skattebo",
+          "position": "RB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Kayvon Thibodeaux",
+          "position": "LB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Micah McFadden",
+          "position": "LB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "NYJ": {
+      "team": "NYJ",
+      "injury_impact_score": 29.7,
+      "qb_availability_score": 45.0,
+      "offense_health_score": 56.3,
+      "defense_health_score": 100.0,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 52.0,
+      "trend_score": 68.3,
+      "critical_absences": [
+        {
+          "player": "Justin Fields",
+          "position": "QB",
+          "status": "DOUBTFUL",
+          "risk": "MEDIUM"
+        },
+        {
+          "player": "Garrett Wilson",
+          "position": "WR",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Alijah Vera-Tucker",
+          "position": "OL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Andre Cisco",
+          "position": "DB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Azareye'h Thomas",
+          "position": "DB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "PHI": {
+      "team": "PHI",
+      "injury_impact_score": 13.8,
+      "qb_availability_score": 100.0,
+      "offense_health_score": 84.7,
+      "defense_health_score": 94.6,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 72.0,
+      "trend_score": 64.8,
+      "critical_absences": [
+        {
+          "player": "Jaelan Phillips",
+          "position": "LB",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Jalen Carter",
+          "position": "DL",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Landon Dickerson",
+          "position": "OL",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Lane Johnson",
+          "position": "OL",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Nakobe Dean",
+          "position": "LB",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "PIT": {
+      "team": "PIT",
+      "injury_impact_score": 15.6,
+      "qb_availability_score": 86.6,
+      "offense_health_score": 77.0,
+      "defense_health_score": 100.0,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 75.9,
+      "trend_score": 54.5,
+      "critical_absences": [
+        {
+          "player": "Skylar Thompson",
+          "position": "QB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "DK Metcalf",
+          "position": "WR",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Broderick Jones",
+          "position": "OL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Cory Trice Jr.",
+          "position": "DB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "DeShon Elliott",
+          "position": "DB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "SEA": {
+      "team": "SEA",
+      "injury_impact_score": 10.8,
+      "qb_availability_score": 90.5,
+      "offense_health_score": 86.2,
+      "defense_health_score": 97.0,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 69.9,
+      "trend_score": 65.2,
+      "critical_absences": [
+        {
+          "player": "Jalen Milroe",
+          "position": "QB",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Charles Cross",
+          "position": "OL",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Coby Bryant",
+          "position": "DB",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Jared Ivey",
+          "position": "LB",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Tory Horton",
+          "position": "WR",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "SF": {
+      "team": "SF",
+      "injury_impact_score": 17.6,
+      "qb_availability_score": 76.3,
+      "offense_health_score": 82.4,
+      "defense_health_score": 94.8,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 75.6,
+      "trend_score": 76.9,
+      "critical_absences": [
+        {
+          "player": "Trent Williams",
+          "position": "OL",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Ricky Pearsall",
+          "position": "WR",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Chase Lucas",
+          "position": "DB",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Kurtis Rourke",
+          "position": "QB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Fred Warner",
+          "position": "LB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "TB": {
+      "team": "TB",
+      "injury_impact_score": 14.0,
+      "qb_availability_score": 90.5,
+      "offense_health_score": 83.5,
+      "defense_health_score": 99.1,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 62.9,
+      "trend_score": 63.7,
+      "critical_absences": [
+        {
+          "player": "Connor Bazelak",
+          "position": "QB",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Jamel Dean",
+          "position": "DB",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Anthony Nelson",
+          "position": "LB",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Elijah Simmons",
+          "position": "DL",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        },
+        {
+          "player": "Elijah Klein",
+          "position": "OL",
+          "status": "QUESTIONABLE",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "TEN": {
+      "team": "TEN",
+      "injury_impact_score": 22.8,
+      "qb_availability_score": 59.4,
+      "offense_health_score": 70.5,
+      "defense_health_score": 97.8,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 65.5,
+      "trend_score": 47.7,
+      "critical_absences": [
+        {
+          "player": "Will Levis",
+          "position": "QB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Calvin Ridley",
+          "position": "WR",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Kevin Winston Jr.",
+          "position": "DB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "L'Jarius Sneed",
+          "position": "DB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Xavier Woods",
+          "position": "DB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        }
+      ]
+    },
+    "WAS": {
+      "team": "WAS",
+      "injury_impact_score": 21.8,
+      "qb_availability_score": 100.0,
+      "offense_health_score": 64.8,
+      "defense_health_score": 100.0,
+      "offensive_line_health_score": 100.0,
+      "player_form_score": 65.8,
+      "trend_score": 54.8,
+      "critical_absences": [
+        {
+          "player": "Jaylin Lane",
+          "position": "WR",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Luke McCaffrey",
+          "position": "WR",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Dorance Armstrong",
+          "position": "DL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Marshon Lattimore",
+          "position": "DB",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        },
+        {
+          "player": "Sam Cosmi",
+          "position": "OL",
+          "status": "DOUBTFUL",
+          "risk": "LOW"
+        }
+      ]
+    }
+  }
+}

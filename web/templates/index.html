@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GridIron Oracle</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css', v=asset_version) }}" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js" defer></script>
+    <script src="{{ url_for('static', filename='app.js', v=asset_version) }}" defer></script>
+  </head>
+  <body>
+    <div class="ambient"></div>
+    <main class="app">
+      <header class="topbar">
+        <div class="brand-block">
+          <p class="kicker">NFL DECISION ENGINE</p>
+          <h1>GridIron Oracle</h1>
+          <p class="subtitle">Weekly matchup intelligence powered by model prediction + live context weighting.</p>
+        </div>
+        <div class="topbar-right">
+          <p id="global-update-meta" class="update-pill">Waiting for weekly context</p>
+          <nav class="tabs">
+            <button class="tab-btn active" data-tab="predictor">Matchup Lab</button>
+            <button class="tab-btn" data-tab="performance">Model Bench</button>
+          </nav>
+        </div>
+      </header>
+
+      <section id="predictor-view" class="view active">
+        <div class="predictor-grid">
+          <article class="panel control-panel">
+            <h2>Build Matchup</h2>
+            <p class="panel-sub">Select teams and run a context-adjusted projection.</p>
+
+            <div class="selector-wrap">
+              <div class="selector-block home-block">
+                <div class="team-glow" id="home-color-band"></div>
+                <label for="home-team">HOME TEAM</label>
+                <select id="home-team"></select>
+              </div>
+
+              <div class="versus">VS</div>
+
+              <div class="selector-block away-block">
+                <div class="team-glow" id="away-color-band"></div>
+                <label for="away-team">AWAY TEAM</label>
+                <select id="away-team"></select>
+              </div>
+            </div>
+
+            <button id="predict-btn" class="predict-btn">RUN PROJECTION</button>
+            <div id="loading" class="loading hidden">
+              <div class="spinner"></div>
+              <span>Crunching matchup data...</span>
+            </div>
+          </article>
+
+          <article class="panel intel-panel">
+            <h2>Weekly Intel Feed</h2>
+            <p id="update-meta" class="intel-meta">No weekly snapshot loaded yet.</p>
+
+            <div class="intel-stats">
+              <div class="intel-stat">
+                <span>Home Availability</span>
+                <strong id="home-availability">--</strong>
+              </div>
+              <div class="intel-stat">
+                <span>Away Availability</span>
+                <strong id="away-availability">--</strong>
+              </div>
+              <div class="intel-stat">
+                <span>Injury Pressure Gap</span>
+                <strong id="injury-gap">--</strong>
+              </div>
+            </div>
+
+            <p class="intel-note">
+              Model output is adjusted by injuries, QB availability, line health, player form, and recent trend scores.
+            </p>
+          </article>
+        </div>
+
+        <div id="results" class="results hidden">
+          <article class="panel probability-panel">
+            <div class="probability-head">
+              <h2>Win Probability Projection</h2>
+              <p id="analysis-summary">Projection summary appears after you run a matchup.</p>
+            </div>
+
+            <div class="prob-row">
+              <span id="home-prob-label">HOME 0%</span>
+              <span id="away-prob-label">0% AWAY</span>
+            </div>
+
+            <div class="prob-track">
+              <div class="prob-grid-lines"></div>
+              <div id="home-prob-fill" class="prob-fill home-fill"></div>
+              <div id="away-prob-fill" class="prob-fill away-fill"></div>
+            </div>
+          </article>
+
+          <article class="panel score-panel">
+            <h2>Projected Final</h2>
+            <div class="scoreboard">
+              <div class="team-score home-score-team">
+                <p id="home-score-tag">HOME</p>
+                <span id="home-score" class="score">0</span>
+              </div>
+              <div class="separator">:</div>
+              <div class="team-score away-score-team">
+                <p id="away-score-tag">AWAY</p>
+                <span id="away-score" class="score">0</span>
+              </div>
+            </div>
+            <div class="score-footer">
+              <span id="confidence-badge" class="confidence-badge">MEDIUM CONFIDENCE</span>
+            </div>
+          </article>
+
+          <div class="intel-grid">
+            <article class="panel factors-panel">
+              <h2>What Is Driving It</h2>
+              <div id="key-factors" class="key-factors"></div>
+            </article>
+
+            <article class="panel availability-panel">
+              <h2>Availability Report</h2>
+              <div class="availability-columns">
+                <div>
+                  <h3 id="home-availability-title">HOME</h3>
+                  <ul id="home-injury-list" class="injury-list"></ul>
+                </div>
+                <div>
+                  <h3 id="away-availability-title">AWAY</h3>
+                  <ul id="away-injury-list" class="injury-list"></ul>
+                </div>
+              </div>
+
+              <div class="roster-columns">
+                <div>
+                  <h3 id="home-starters-title">HOME STARTERS</h3>
+                  <ul id="home-starters-list" class="starter-list"></ul>
+                </div>
+                <div>
+                  <h3 id="away-starters-title">AWAY STARTERS</h3>
+                  <ul id="away-starters-list" class="starter-list"></ul>
+                </div>
+              </div>
+            </article>
+
+            <article class="panel h2h-panel">
+              <h2>Series History</h2>
+              <p id="h2h-text" class="h2h-text"></p>
+              <div id="h2h-last5" class="h2h-last5"></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="performance-view" class="view">
+        <div class="performance-grid">
+          <article class="panel perf-status-panel">
+            <p id="performance-error" class="perf-status-text">Model bench ready.</p>
+          </article>
+
+          <article class="panel overview-panel">
+            <h2 id="overview-accuracy">Loading...</h2>
+            <p>Vegas-grade systems usually live around the high-60s.</p>
+            <p id="overview-context"></p>
+          </article>
+
+          <article class="panel comparison-panel">
+            <h2>Model Comparison</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Model</th>
+                  <th>Accuracy</th>
+                  <th>ROC-AUC</th>
+                  <th>F1 Score</th>
+                </tr>
+              </thead>
+              <tbody id="model-table-body"></tbody>
+            </table>
+          </article>
+
+          <article class="panel matrix-panel">
+            <h2>Confusion Matrix</h2>
+            <div class="matrix-grid">
+              <div class="matrix-cell" id="cell-tp"></div>
+              <div class="matrix-cell" id="cell-fp"></div>
+              <div class="matrix-cell" id="cell-fn"></div>
+              <div class="matrix-cell" id="cell-tn"></div>
+            </div>
+            <p class="matrix-caption">Rows: actual | Columns: predicted</p>
+          </article>
+
+          <article class="panel importance-panel">
+            <h2>Top Feature Importance</h2>
+            <canvas id="importance-chart"></canvas>
+          </article>
+
+          <article class="panel regression-panel">
+            <h2>Score Margin Model</h2>
+            <p id="reg-mae"></p>
+            <p id="reg-rmse"></p>
+            <p>Interpretation: margins typically land inside one to one-and-a-half possessions.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

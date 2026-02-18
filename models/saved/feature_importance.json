@@ -1,0 +1,82 @@
+[
+  {
+    "feature": "away_avg_yards_allowed",
+    "importance": 0.05113471518862935
+  },
+  {
+    "feature": "home_win_pct_last_5",
+    "importance": 0.04883803341115993
+  },
+  {
+    "feature": "away_avg_points_allowed",
+    "importance": 0.048747418022924725
+  },
+  {
+    "feature": "diff_avg_passing_yards",
+    "importance": 0.047588282738441276
+  },
+  {
+    "feature": "home_elo_rating",
+    "importance": 0.04659590270516933
+  },
+  {
+    "feature": "diff_avg_rushing_yards",
+    "importance": 0.04537776290149671
+  },
+  {
+    "feature": "away_avg_passing_yards",
+    "importance": 0.044119322756244306
+  },
+  {
+    "feature": "diff_avg_total_yards",
+    "importance": 0.03574112414696275
+  },
+  {
+    "feature": "away_avg_rushing_yards",
+    "importance": 0.035406921597273266
+  },
+  {
+    "feature": "home_avg_points_allowed",
+    "importance": 0.034743020936098136
+  },
+  {
+    "feature": "away_win_pct_last_5",
+    "importance": 0.033371851588892866
+  },
+  {
+    "feature": "home_avg_rushing_yards",
+    "importance": 0.029003620741100092
+  },
+  {
+    "feature": "away_avg_points_scored",
+    "importance": 0.028585128834795352
+  },
+  {
+    "feature": "diff_elo_rating",
+    "importance": 0.027852159086760458
+  },
+  {
+    "feature": "home_avg_total_yards",
+    "importance": 0.026361002008170684
+  },
+  {
+    "feature": "away_avg_total_yards",
+    "importance": 0.023975180939678757
+  },
+  {
+    "feature": "home_avg_passing_yards",
+    "importance": 0.02326863048351784
+  },
+  {
+    "feature": "diff_avg_yards_allowed",
+    "importance": 0.02303529888156688
+  },
+  {
+    "feature": "diff_sos",
+    "importance": 0.02081237416102404
+  },
+  {
+    "feature": "diff_avg_points_scored",
+    "importance": 0.019765212959372634
+  }
+]

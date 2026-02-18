@@ -1,0 +1,8222 @@
+{
+  "ARI_ATL": {
+    "teams": [
+      "ARI",
+      "ATL"
+    ],
+    "wins": {
+      "ARI": 3,
+      "ATL": 1
+    },
+    "last_5": [
+      "ATL",
+      "ARI",
+      "ARI",
+      "ARI"
+    ],
+    "games_played": 4
+  },
+  "ARI_BAL": {
+    "teams": [
+      "ARI",
+      "BAL"
+    ],
+    "wins": {
+      "ARI": 0,
+      "BAL": 2
+    },
+    "last_5": [
+      "BAL",
+      "BAL"
+    ],
+    "games_played": 2
+  },
+  "ARI_BUF": {
+    "teams": [
+      "ARI",
+      "BUF"
+    ],
+    "wins": {
+      "ARI": 1,
+      "BUF": 1
+    },
+    "last_5": [
+      "BUF",
+      "ARI"
+    ],
+    "games_played": 2
+  },
+  "ARI_CAR": {
+    "teams": [
+      "ARI",
+      "CAR"
+    ],
+    "wins": {
+      "ARI": 2,
+      "CAR": 2
+    },
+    "last_5": [
+      "CAR",
+      "ARI",
+      "CAR",
+      "ARI"
+    ],
+    "games_played": 4
+  },
+  "ARI_CHI": {
+    "teams": [
+      "ARI",
+      "CHI"
+    ],
+    "wins": {
+      "ARI": 5,
+      "CHI": 1
+    },
+    "last_5": [
+      "ARI",
+      "ARI",
+      "ARI",
+      "ARI",
+      "ARI"
+    ],
+    "games_played": 6
+  },
+  "ARI_CIN": {
+    "teams": [
+      "ARI",
+      "CIN"
+    ],
+    "wins": {
+      "ARI": 0,
+      "CIN": 2
+    },
+    "last_5": [
+      "CIN",
+      "CIN"
+    ],
+    "games_played": 2
+  },
+  "ARI_CLE": {
+    "teams": [
+      "ARI",
+      "CLE"
+    ],
+    "wins": {
+      "ARI": 1,
+      "CLE": 1
+    },
+    "last_5": [
+      "ARI",
+      "CLE"
+    ],
+    "games_played": 2
+  },
+  "ARI_DAL": {
+    "teams": [
+      "ARI",
+      "DAL"
+    ],
+    "wins": {
+      "ARI": 0,
+      "DAL": 2
+    },
+    "last_5": [
+      "DAL",
+      "DAL"
+    ],
+    "games_played": 2
+  },
+  "ARI_DEN": {
+    "teams": [
+      "ARI",
+      "DEN"
+    ],
+    "wins": {
+      "ARI": 1,
+      "DEN": 0
+    },
+    "last_5": [
+      "ARI"
+    ],
+    "games_played": 1
+  },
+  "ARI_DET": {
+    "teams": [
+      "ARI",
+      "DET"
+    ],
+    "wins": {
+      "ARI": 0,
+      "DET": 4
+    },
+    "last_5": [
+      "DET",
+      "DET",
+      "DET",
+      "DET"
+    ],
+    "games_played": 4
+  },
+  "ARI_GB": {
+    "teams": [
+      "ARI",
+      "GB"
+    ],
+    "wins": {
+      "ARI": 1,
+      "GB": 2
+    },
+    "last_5": [
+      "GB",
+      "ARI",
+      "GB"
+    ],
+    "games_played": 3
+  },
+  "ARI_HOU": {
+    "teams": [
+      "ARI",
+      "HOU"
+    ],
+    "wins": {
+      "ARI": 3,
+      "HOU": 2
+    },
+    "last_5": [
+      "HOU",
+      "ARI",
+      "ARI",
+      "ARI",
+      "HOU"
+    ],
+    "games_played": 5
+  },
+  "ARI_IND": {
+    "teams": [
+      "ARI",
+      "IND"
+    ],
+    "wins": {
+      "ARI": 0,
+      "IND": 4
+    },
+    "last_5": [
+      "IND",
+      "IND",
+      "IND",
+      "IND"
+    ],
+    "games_played": 4
+  },
+  "ARI_JAX": {
+    "teams": [
+      "ARI",
+      "JAX"
+    ],
+    "wins": {
+      "ARI": 2,
+      "JAX": 2
+    },
+    "last_5": [
+      "ARI",
+      "JAX",
+      "ARI",
+      "JAX"
+    ],
+    "games_played": 4
+  },
+  "ARI_KC": {
+    "teams": [
+      "ARI",
+      "KC"
+    ],
+    "wins": {
+      "ARI": 0,
+      "KC": 4
+    },
+    "last_5": [
+      "KC",
+      "KC",
+      "KC",
+      "KC"
+    ],
+    "games_played": 4
+  },
+  "ARI_LAC": {
+    "teams": [
+      "ARI",
+      "LAC"
+    ],
+    "wins": {
+      "ARI": 3,
+      "LAC": 1
+    },
+    "last_5": [
+      "ARI",
+      "ARI",
+      "ARI",
+      "LAC"
+    ],
+    "games_played": 4
+  },
+  "ARI_LAR": {
+    "teams": [
+      "ARI",
+      "LAR"
+    ],
+    "wins": {
+      "ARI": 4,
+      "LAR": 3
+    },
+    "last_5": [
+      "ARI",
+      "ARI",
+      "LAR",
+      "ARI",
+      "LAR"
+    ],
+    "games_played": 7
+  },
+  "ARI_LV": {
+    "teams": [
+      "ARI",
+      "LV"
+    ],
+    "wins": {
+      "ARI": 2,
+      "LV": 2
+    },
+    "last_5": [
+      "LV",
+      "ARI",
+      "ARI",
+      "LV"
+    ],
+    "games_played": 4
+  },
+  "ARI_MIA": {
+    "teams": [
+      "ARI",
+      "MIA"
+    ],
+    "wins": {
+      "ARI": 1,
+      "MIA": 2
+    },
+    "last_5": [
+      "MIA",
+      "ARI",
+      "MIA"
+    ],
+    "games_played": 3
+  },
+  "ARI_MIN": {
+    "teams": [
+      "ARI",
+      "MIN"
+    ],
+    "wins": {
+      "ARI": 3,
+      "MIN": 0
+    },
+    "last_5": [
+      "ARI",
+      "ARI",
+      "ARI"
+    ],
+    "games_played": 3
+  },
+  "ARI_NE": {
+    "teams": [
+      "ARI",
+      "NE"
+    ],
+    "wins": {
+      "ARI": 4,
+      "NE": 0
+    },
+    "last_5": [
+      "ARI",
+      "ARI",
+      "ARI",
+      "ARI"
+    ],
+    "games_played": 4
+  },
+  "ARI_NO": {
+    "teams": [
+      "ARI",
+      "NO"
+    ],
+    "wins": {
+      "ARI": 2,
+      "NO": 3
+    },
+    "last_5": [
+      "NO",
+      "NO",
+      "ARI",
+      "NO",
+      "ARI"
+    ],
+    "games_played": 5
+  },
+  "ARI_NYG": {
+    "teams": [
+      "ARI",
+      "NYG"
+    ],
+    "wins": {
+      "ARI": 1,
+      "NYG": 2
+    },
+    "last_5": [
+      "ARI",
+      "NYG",
+      "NYG"
+    ],
+    "games_played": 3
+  },
+  "ARI_NYJ": {
+    "teams": [
+      "ARI",
+      "NYJ"
+    ],
+    "wins": {
+      "ARI": 1,
+      "NYJ": 1
+    },
+    "last_5": [
+      "ARI",
+      "NYJ"
+    ],
+    "games_played": 2
+  },
+  "ARI_PHI": {
+    "teams": [
+      "ARI",
+      "PHI"
+    ],
+    "wins": {
+      "ARI": 2,
+      "PHI": 2
+    },
+    "last_5": [
+      "PHI",
+      "PHI",
+      "ARI",
+      "ARI"
+    ],
+    "games_played": 4
+  },
+  "ARI_PIT": {
+    "teams": [
+      "ARI",
+      "PIT"
+    ],
+    "wins": {
+      "ARI": 2,
+      "PIT": 3
+    },
+    "last_5": [
+      "PIT",
+      "ARI",
+      "ARI",
+      "PIT",
+      "PIT"
+    ],
+    "games_played": 5
+  },
+  "ARI_SEA": {
+    "teams": [
+      "ARI",
+      "SEA"
+    ],
+    "wins": {
+      "ARI": 3,
+      "SEA": 4
+    },
+    "last_5": [
+      "SEA",
+      "ARI",
+      "SEA",
+      "ARI",
+      "SEA"
+    ],
+    "games_played": 7
+  },
+  "ARI_SF": {
+    "teams": [
+      "ARI",
+      "SF"
+    ],
+    "wins": {
+      "ARI": 1,
+      "SF": 6
+    },
+    "last_5": [
+      "SF",
+      "SF",
+      "SF",
+      "ARI",
+      "SF"
+    ],
+    "games_played": 7
+  },
+  "ARI_TB": {
+    "teams": [
+      "ARI",
+      "TB"
+    ],
+    "wins": {
+      "ARI": 1,
+      "TB": 4
+    },
+    "last_5": [
+      "ARI",
+      "TB",
+      "TB",
+      "TB",
+      "TB"
+    ],
+    "games_played": 5
+  },
+  "ARI_TEN": {
+    "teams": [
+      "ARI",
+      "TEN"
+    ],
+    "wins": {
+      "ARI": 1,
+      "TEN": 3
+    },
+    "last_5": [
+      "TEN",
+      "TEN",
+      "ARI",
+      "TEN"
+    ],
+    "games_played": 4
+  },
+  "ARI_WAS": {
+    "teams": [
+      "ARI",
+      "WAS"
+    ],
+    "wins": {
+      "ARI": 1,
+      "WAS": 2
+    },
+    "last_5": [
+      "ARI",
+      "WAS",
+      "WAS"
+    ],
+    "games_played": 3
+  },
+  "ATL_BAL": {
+    "teams": [
+      "ATL",
+      "BAL"
+    ],
+    "wins": {
+      "ATL": 1,
+      "BAL": 3
+    },
+    "last_5": [
+      "BAL",
+      "BAL",
+      "ATL",
+      "BAL"
+    ],
+    "games_played": 4
+  },
+  "ATL_BUF": {
+    "teams": [
+      "ATL",
+      "BUF"
+    ],
+    "wins": {
+      "ATL": 0,
+      "BUF": 3
+    },
+    "last_5": [
+      "BUF",
+      "BUF",
+      "BUF"
+    ],
+    "games_played": 3
+  },
+  "ATL_CAR": {
+    "teams": [
+      "ATL",
+      "CAR"
+    ],
+    "wins": {
+      "ATL": 5,
+      "CAR": 2
+    },
+    "last_5": [
+      "ATL",
+      "ATL",
+      "ATL",
+      "ATL",
+      "ATL"
+    ],
+    "games_played": 7
+  },
+  "ATL_CHI": {
+    "teams": [
+      "ATL",
+      "CHI"
+    ],
+    "wins": {
+      "ATL": 4,
+      "CHI": 0
+    },
+    "last_5": [
+      "ATL",
+      "ATL",
+      "ATL",
+      "ATL"
+    ],
+    "games_played": 4
+  },
+  "ATL_CIN": {
+    "teams": [
+      "ATL",
+      "CIN"
+    ],
+    "wins": {
+      "ATL": 0,
+      "CIN": 4
+    },
+    "last_5": [
+      "CIN",
+      "CIN",
+      "CIN",
+      "CIN"
+    ],
+    "games_played": 4
+  },
+  "ATL_CLE": {
+    "teams": [
+      "ATL",
+      "CLE"
+    ],
+    "wins": {
+      "ATL": 2,
+      "CLE": 1
+    },
+    "last_5": [
+      "CLE",
+      "ATL",
+      "ATL"
+    ],
+    "games_played": 3
+  },
+  "ATL_DAL": {
+    "teams": [
+      "ATL",
+      "DAL"
+    ],
+    "wins": {
+      "ATL": 0,
+      "DAL": 3
+    },
+    "last_5": [
+      "DAL",
+      "DAL",
+      "DAL"
+    ],
+    "games_played": 3
+  },
+  "ATL_DEN": {
+    "teams": [
+      "ATL",
+      "DEN"
+    ],
+    "wins": {
+      "ATL": 0,
+      "DEN": 3
+    },
+    "last_5": [
+      "DEN",
+      "DEN",
+      "DEN"
+    ],
+    "games_played": 3
+  },
+  "ATL_DET": {
+    "teams": [
+      "ATL",
+      "DET"
+    ],
+    "wins": {
+      "ATL": 0,
+      "DET": 5
+    },
+    "last_5": [
+      "DET",
+      "DET",
+      "DET",
+      "DET",
+      "DET"
+    ],
+    "games_played": 5
+  },
+  "ATL_GB": {
+    "teams": [
+      "ATL",
+      "GB"
+    ],
+    "wins": {
+      "ATL": 0,
+      "GB": 4
+    },
+    "last_5": [
+      "GB",
+      "GB",
+      "GB",
+      "GB"
+    ],
+    "games_played": 4
+  },
+  "ATL_HOU": {
+    "teams": [
+      "ATL",
+      "HOU"
+    ],
+    "wins": {
+      "ATL": 1,
+      "HOU": 2
+    },
+    "last_5": [
+      "ATL",
+      "HOU",
+      "HOU"
+    ],
+    "games_played": 3
+  },
+  "ATL_IND": {
+    "teams": [
+      "ATL",
+      "IND"
+    ],
+    "wins": {
+      "ATL": 1,
+      "IND": 1
+    },
+    "last_5": [
+      "IND",
+      "ATL"
+    ],
+    "games_played": 2
+  },
+  "ATL_JAX": {
+    "teams": [
+      "ATL",
+      "JAX"
+    ],
+    "wins": {
+      "ATL": 1,
+      "JAX": 3
+    },
+    "last_5": [
+      "JAX",
+      "ATL",
+      "JAX",
+      "JAX"
+    ],
+    "games_played": 4
+  },
+  "ATL_KC": {
+    "teams": [
+      "ATL",
+      "KC"
+    ],
+    "wins": {
+      "ATL": 1,
+      "KC": 2
+    },
+    "last_5": [
+      "KC",
+      "ATL",
+      "KC"
+    ],
+    "games_played": 3
+  },
+  "ATL_LAC": {
+    "teams": [
+      "ATL",
+      "LAC"
+    ],
+    "wins": {
+      "ATL": 3,
+      "LAC": 1
+    },
+    "last_5": [
+      "ATL",
+      "ATL",
+      "ATL",
+      "LAC"
+    ],
+    "games_played": 4
+  },
+  "ATL_LAR": {
+    "teams": [
+      "ATL",
+      "LAR"
+    ],
+    "wins": {
+      "ATL": 1,
+      "LAR": 0
+    },
+    "last_5": [
+      "ATL"
+    ],
+    "games_played": 1
+  },
+  "ATL_LV": {
+    "teams": [
+      "ATL",
+      "LV"
+    ],
+    "wins": {
+      "ATL": 2,
+      "LV": 3
+    },
+    "last_5": [
+      "ATL",
+      "LV",
+      "LV",
+      "ATL",
+      "LV"
+    ],
+    "games_played": 5
+  },
+  "ATL_MIA": {
+    "teams": [
+      "ATL",
+      "MIA"
+    ],
+    "wins": {
+      "ATL": 0,
+      "MIA": 4
+    },
+    "last_5": [
+      "MIA",
+      "MIA",
+      "MIA",
+      "MIA"
+    ],
+    "games_played": 4
+  },
+  "ATL_MIN": {
+    "teams": [
+      "ATL",
+      "MIN"
+    ],
+    "wins": {
+      "ATL": 1,
+      "MIN": 4
+    },
+    "last_5": [
+      "MIN",
+      "MIN",
+      "MIN",
+      "MIN",
+      "ATL"
+    ],
+    "games_played": 5
+  },
+  "ATL_NE": {
+    "teams": [
+      "ATL",
+      "NE"
+    ],
+    "wins": {
+      "ATL": 1,
+      "NE": 1
+    },
+    "last_5": [
+      "NE",
+      "ATL"
+    ],
+    "games_played": 2
+  },
+  "ATL_NO": {
+    "teams": [
+      "ATL",
+      "NO"
+    ],
+    "wins": {
+      "ATL": 5,
+      "NO": 2
+    },
+    "last_5": [
+      "ATL",
+      "NO",
+      "ATL",
+      "NO",
+      "ATL"
+    ],
+    "games_played": 7
+  },
+  "ATL_NYG": {
+    "teams": [
+      "ATL",
+      "NYG"
+    ],
+    "wins": {
+      "ATL": 2,
+      "NYG": 1
+    },
+    "last_5": [
+      "NYG",
+      "ATL",
+      "ATL"
+    ],
+    "games_played": 3
+  },
+  "ATL_NYJ": {
+    "teams": [
+      "ATL",
+      "NYJ"
+    ],
+    "wins": {
+      "ATL": 4,
+      "NYJ": 1
+    },
+    "last_5": [
+      "ATL",
+      "NYJ",
+      "ATL",
+      "ATL",
+      "ATL"
+    ],
+    "games_played": 5
+  },
+  "ATL_PHI": {
+    "teams": [
+      "ATL",
+      "PHI"
+    ],
+    "wins": {
+      "ATL": 1,
+      "PHI": 3
+    },
+    "last_5": [
+      "PHI",
+      "ATL",
+      "PHI",
+      "PHI"
+    ],
+    "games_played": 4
+  },
+  "ATL_PIT": {
+    "teams": [
+      "ATL",
+      "PIT"
+    ],
+    "wins": {
+      "ATL": 1,
+      "PIT": 1
+    },
+    "last_5": [
+      "ATL",
+      "PIT"
+    ],
+    "games_played": 2
+  },
+  "ATL_SEA": {
+    "teams": [
+      "ATL",
+      "SEA"
+    ],
+    "wins": {
+      "ATL": 1,
+      "SEA": 1
+    },
+    "last_5": [
+      "SEA",
+      "ATL"
+    ],
+    "games_played": 2
+  },
+  "ATL_SF": {
+    "teams": [
+      "ATL",
+      "SF"
+    ],
+    "wins": {
+      "ATL": 0,
+      "SF": 4
+    },
+    "last_5": [
+      "SF",
+      "SF",
+      "SF",
+      "SF"
+    ],
+    "games_played": 4
+  },
+  "ATL_TB": {
+    "teams": [
+      "ATL",
+      "TB"
+    ],
+    "wins": {
+      "ATL": 3,
+      "TB": 4
+    },
+    "last_5": [
+      "TB",
+      "TB",
+      "TB",
+      "ATL",
+      "ATL"
+    ],
+    "games_played": 7
+  },
+  "ATL_TEN": {
+    "teams": [
+      "ATL",
+      "TEN"
+    ],
+    "wins": {
+      "ATL": 2,
+      "TEN": 3
+    },
+    "last_5": [
+      "ATL",
+      "ATL",
+      "TEN",
+      "TEN",
+      "TEN"
+    ],
+    "games_played": 5
+  },
+  "ATL_WAS": {
+    "teams": [
+      "ATL",
+      "WAS"
+    ],
+    "wins": {
+      "ATL": 2,
+      "WAS": 1
+    },
+    "last_5": [
+      "ATL",
+      "WAS",
+      "ATL"
+    ],
+    "games_played": 3
+  },
+  "BAL_BUF": {
+    "teams": [
+      "BAL",
+      "BUF"
+    ],
+    "wins": {
+      "BAL": 1,
+      "BUF": 3
+    },
+    "last_5": [
+      "BUF",
+      "BAL",
+      "BUF",
+      "BUF"
+    ],
+    "games_played": 4
+  },
+  "BAL_CAR": {
+    "teams": [
+      "BAL",
+      "CAR"
+    ],
+    "wins": {
+      "BAL": 2,
+      "CAR": 0
+    },
+    "last_5": [
+      "BAL",
+      "BAL"
+    ],
+    "games_played": 2
+  },
+  "BAL_CHI": {
+    "teams": [
+      "BAL",
+      "CHI"
+    ],
+    "wins": {
+      "BAL": 1,
+      "CHI": 0
+    },
+    "last_5": [
+      "BAL"
+    ],
+    "games_played": 1
+  },
+  "BAL_CIN": {
+    "teams": [
+      "BAL",
+      "CIN"
+    ],
+    "wins": {
+      "BAL": 1,
+      "CIN": 6
+    },
+    "last_5": [
+      "CIN",
+      "CIN",
+      "BAL",
+      "CIN",
+      "CIN"
+    ],
+    "games_played": 7
+  },
+  "BAL_CLE": {
+    "teams": [
+      "BAL",
+      "CLE"
+    ],
+    "wins": {
+      "BAL": 5,
+      "CLE": 2
+    },
+    "last_5": [
+      "BAL",
+      "BAL",
+      "BAL",
+      "CLE",
+      "CLE"
+    ],
+    "games_played": 7
+  },
+  "BAL_DAL": {
+    "teams": [
+      "BAL",
+      "DAL"
+    ],
+    "wins": {
+      "BAL": 1,
+      "DAL": 1
+    },
+    "last_5": [
+      "DAL",
+      "BAL"
+    ],
+    "games_played": 2
+  },
+  "BAL_DEN": {
+    "teams": [
+      "BAL",
+      "DEN"
+    ],
+    "wins": {
+      "BAL": 2,
+      "DEN": 0
+    },
+    "last_5": [
+      "BAL",
+      "BAL"
+    ],
+    "games_played": 2
+  },
+  "BAL_DET": {
+    "teams": [
+      "BAL",
+      "DET"
+    ],
+    "wins": {
+      "BAL": 2,
+      "DET": 2
+    },
+    "last_5": [
+      "BAL",
+      "DET",
+      "BAL",
+      "DET"
+    ],
+    "games_played": 4
+  },
+  "BAL_GB": {
+    "teams": [
+      "BAL",
+      "GB"
+    ],
+    "wins": {
+      "BAL": 2,
+      "GB": 2
+    },
+    "last_5": [
+      "BAL",
+      "GB",
+      "BAL",
+      "GB"
+    ],
+    "games_played": 4
+  },
+  "BAL_HOU": {
+    "teams": [
+      "BAL",
+      "HOU"
+    ],
+    "wins": {
+      "BAL": 3,
+      "HOU": 0
+    },
+    "last_5": [
+      "BAL",
+      "BAL",
+      "BAL"
+    ],
+    "games_played": 3
+  },
+  "BAL_IND": {
+    "teams": [
+      "BAL",
+      "IND"
+    ],
+    "wins": {
+      "BAL": 1,
+      "IND": 3
+    },
+    "last_5": [
+      "IND",
+      "BAL",
+      "IND",
+      "IND"
+    ],
+    "games_played": 4
+  },
+  "BAL_JAX": {
+    "teams": [
+      "BAL",
+      "JAX"
+    ],
+    "wins": {
+      "BAL": 2,
+      "JAX": 1
+    },
+    "last_5": [
+      "JAX",
+      "BAL",
+      "BAL"
+    ],
+    "games_played": 3
+  },
+  "BAL_KC": {
+    "teams": [
+      "BAL",
+      "KC"
+    ],
+    "wins": {
+      "BAL": 2,
+      "KC": 1
+    },
+    "last_5": [
+      "BAL",
+      "KC",
+      "BAL"
+    ],
+    "games_played": 3
+  },
+  "BAL_LAC": {
+    "teams": [
+      "BAL",
+      "LAC"
+    ],
+    "wins": {
+      "BAL": 4,
+      "LAC": 0
+    },
+    "last_5": [
+      "BAL",
+      "BAL",
+      "BAL",
+      "BAL"
+    ],
+    "games_played": 4
+  },
+  "BAL_LAR": {
+    "teams": [
+      "BAL",
+      "LAR"
+    ],
+    "wins": {
+      "BAL": 4,
+      "LAR": 1
+    },
+    "last_5": [
+      "BAL",
+      "LAR",
+      "BAL",
+      "BAL",
+      "BAL"
+    ],
+    "games_played": 5
+  },
+  "BAL_LV": {
+    "teams": [
+      "BAL",
+      "LV"
+    ],
+    "wins": {
+      "BAL": 3,
+      "LV": 1
+    },
+    "last_5": [
+      "BAL",
+      "BAL",
+      "BAL",
+      "LV"
+    ],
+    "games_played": 4
+  },
+  "BAL_MIA": {
+    "teams": [
+      "BAL",
+      "MIA"
+    ],
+    "wins": {
+      "BAL": 2,
+      "MIA": 0
+    },
+    "last_5": [
+      "BAL",
+      "BAL"
+    ],
+    "games_played": 2
+  },
+  "BAL_MIN": {
+    "teams": [
+      "BAL",
+      "MIN"
+    ],
+    "wins": {
+      "BAL": 2,
+      "MIN": 1
+    },
+    "last_5": [
+      "BAL",
+      "MIN",
+      "BAL"
+    ],
+    "games_played": 3
+  },
+  "BAL_NE": {
+    "teams": [
+      "BAL",
+      "NE"
+    ],
+    "wins": {
+      "BAL": 4,
+      "NE": 1
+    },
+    "last_5": [
+      "BAL",
+      "NE",
+      "BAL",
+      "BAL",
+      "BAL"
+    ],
+    "games_played": 5
+  },
+  "BAL_NO": {
+    "teams": [
+      "BAL",
+      "NO"
+    ],
+    "wins": {
+      "BAL": 2,
+      "NO": 2
+    },
+    "last_5": [
+      "BAL",
+      "BAL",
+      "NO",
+      "NO"
+    ],
+    "games_played": 4
+  },
+  "BAL_NYG": {
+    "teams": [
+      "BAL",
+      "NYG"
+    ],
+    "wins": {
+      "BAL": 1,
+      "NYG": 1
+    },
+    "last_5": [
+      "BAL",
+      "NYG"
+    ],
+    "games_played": 2
+  },
+  "BAL_NYJ": {
+    "teams": [
+      "BAL",
+      "NYJ"
+    ],
+    "wins": {
+      "BAL": 2,
+      "NYJ": 2
+    },
+    "last_5": [
+      "NYJ",
+      "BAL",
+      "NYJ",
+      "BAL"
+    ],
+    "games_played": 4
+  },
+  "BAL_PHI": {
+    "teams": [
+      "BAL",
+      "PHI"
+    ],
+    "wins": {
+      "BAL": 1,
+      "PHI": 2
+    },
+    "last_5": [
+      "PHI",
+      "PHI",
+      "BAL"
+    ],
+    "games_played": 3
+  },
+  "BAL_PIT": {
+    "teams": [
+      "BAL",
+      "PIT"
+    ],
+    "wins": {
+      "BAL": 4,
+      "PIT": 3
+    },
+    "last_5": [
+      "PIT",
+      "BAL",
+      "BAL",
+      "BAL",
+      "PIT"
+    ],
+    "games_played": 7
+  },
+  "BAL_SEA": {
+    "teams": [
+      "BAL",
+      "SEA"
+    ],
+    "wins": {
+      "BAL": 4,
+      "SEA": 1
+    },
+    "last_5": [
+      "BAL",
+      "BAL",
+      "BAL",
+      "SEA",
+      "BAL"
+    ],
+    "games_played": 5
+  },
+  "BAL_SF": {
+    "teams": [
+      "BAL",
+      "SF"
+    ],
+    "wins": {
+      "BAL": 3,
+      "SF": 2
+    },
+    "last_5": [
+      "SF",
+      "SF",
+      "BAL",
+      "BAL",
+      "BAL"
+    ],
+    "games_played": 5
+  },
+  "BAL_TB": {
+    "teams": [
+      "BAL",
+      "TB"
+    ],
+    "wins": {
+      "BAL": 3,
+      "TB": 0
+    },
+    "last_5": [
+      "BAL",
+      "BAL",
+      "BAL"
+    ],
+    "games_played": 3
+  },
+  "BAL_TEN": {
+    "teams": [
+      "BAL",
+      "TEN"
+    ],
+    "wins": {
+      "BAL": 3,
+      "TEN": 1
+    },
+    "last_5": [
+      "BAL",
+      "BAL",
+      "TEN",
+      "BAL"
+    ],
+    "games_played": 4
+  },
+  "BAL_WAS": {
+    "teams": [
+      "BAL",
+      "WAS"
+    ],
+    "wins": {
+      "BAL": 6,
+      "WAS": 1
+    },
+    "last_5": [
+      "BAL",
+      "BAL",
+      "BAL",
+      "BAL",
+      "WAS"
+    ],
+    "games_played": 7
+  },
+  "BUF_CAR": {
+    "teams": [
+      "BUF",
+      "CAR"
+    ],
+    "wins": {
+      "BUF": 2,
+      "CAR": 0
+    },
+    "last_5": [
+      "BUF",
+      "BUF"
+    ],
+    "games_played": 2
+  },
+  "BUF_CHI": {
+    "teams": [
+      "BUF",
+      "CHI"
+    ],
+    "wins": {
+      "BUF": 4,
+      "CHI": 2
+    },
+    "last_5": [
+      "BUF",
+      "BUF",
+      "CHI",
+      "BUF",
+      "BUF"
+    ],
+    "games_played": 6
+  },
+  "BUF_CIN": {
+    "teams": [
+      "BUF",
+      "CIN"
+    ],
+    "wins": {
+      "BUF": 1,
+      "CIN": 4
+    },
+    "last_5": [
+      "CIN",
+      "CIN",
+      "BUF",
+      "CIN",
+      "CIN"
+    ],
+    "games_played": 5
+  },
+  "BUF_CLE": {
+    "teams": [
+      "BUF",
+      "CLE"
+    ],
+    "wins": {
+      "BUF": 3,
+      "CLE": 0
+    },
+    "last_5": [
+      "BUF",
+      "BUF",
+      "BUF"
+    ],
+    "games_played": 3
+  },
+  "BUF_DAL": {
+    "teams": [
+      "BUF",
+      "DAL"
+    ],
+    "wins": {
+      "BUF": 2,
+      "DAL": 1
+    },
+    "last_5": [
+      "DAL",
+      "BUF",
+      "BUF"
+    ],
+    "games_played": 3
+  },
+  "BUF_DEN": {
+    "teams": [
+      "BUF",
+      "DEN"
+    ],
+    "wins": {
+      "BUF": 2,
+      "DEN": 0
+    },
+    "last_5": [
+      "BUF",
+      "BUF"
+    ],
+    "games_played": 2
+  },
+  "BUF_DET": {
+    "teams": [
+      "BUF",
+      "DET"
+    ],
+    "wins": {
+      "BUF": 1,
+      "DET": 1
+    },
+    "last_5": [
+      "BUF",
+      "DET"
+    ],
+    "games_played": 2
+  },
+  "BUF_GB": {
+    "teams": [
+      "BUF",
+      "GB"
+    ],
+    "wins": {
+      "BUF": 1,
+      "GB": 2
+    },
+    "last_5": [
+      "BUF",
+      "GB",
+      "GB"
+    ],
+    "games_played": 3
+  },
+  "BUF_HOU": {
+    "teams": [
+      "BUF",
+      "HOU"
+    ],
+    "wins": {
+      "BUF": 0,
+      "HOU": 1
+    },
+    "last_5": [
+      "HOU"
+    ],
+    "games_played": 1
+  },
+  "BUF_IND": {
+    "teams": [
+      "BUF",
+      "IND"
+    ],
+    "wins": {
+      "BUF": 4,
+      "IND": 0
+    },
+    "last_5": [
+      "BUF",
+      "BUF",
+      "BUF",
+      "BUF"
+    ],
+    "games_played": 4
+  },
+  "BUF_JAX": {
+    "teams": [
+      "BUF",
+      "JAX"
+    ],
+    "wins": {
+      "BUF": 3,
+      "JAX": 1
+    },
+    "last_5": [
+      "BUF",
+      "BUF",
+      "JAX",
+      "BUF"
+    ],
+    "games_played": 4
+  },
+  "BUF_KC": {
+    "teams": [
+      "BUF",
+      "KC"
+    ],
+    "wins": {
+      "BUF": 2,
+      "KC": 1
+    },
+    "last_5": [
+      "BUF",
+      "KC",
+      "BUF"
+    ],
+    "games_played": 3
+  },
+  "BUF_LAC": {
+    "teams": [
+      "BUF",
+      "LAC"
+    ],
+    "wins": {
+      "BUF": 2,
+      "LAC": 2
+    },
+    "last_5": [
+      "LAC",
+      "BUF",
+      "LAC",
+      "BUF"
+    ],
+    "games_played": 4
+  },
+  "BUF_LAR": {
+    "teams": [
+      "BUF",
+      "LAR"
+    ],
+    "wins": {
+      "BUF": 1,
+      "LAR": 1
+    },
+    "last_5": [
+      "BUF",
+      "LAR"
+    ],
+    "games_played": 2
+  },
+  "BUF_LV": {
+    "teams": [
+      "BUF",
+      "LV"
+    ],
+    "wins": {
+      "BUF": 4,
+      "LV": 1
+    },
+    "last_5": [
+      "LV",
+      "BUF",
+      "BUF",
+      "BUF",
+      "BUF"
+    ],
+    "games_played": 5
+  },
+  "BUF_MIA": {
+    "teams": [
+      "BUF",
+      "MIA"
+    ],
+    "wins": {
+      "BUF": 4,
+      "MIA": 3
+    },
+    "last_5": [
+      "MIA",
+      "BUF",
+      "MIA",
+      "BUF",
+      "BUF"
+    ],
+    "games_played": 7
+  },
+  "BUF_MIN": {
+    "teams": [
+      "BUF",
+      "MIN"
+    ],
+    "wins": {
+      "BUF": 3,
+      "MIN": 2
+    },
+    "last_5": [
+      "MIN",
+      "BUF",
+      "BUF",
+      "BUF",
+      "MIN"
+    ],
+    "games_played": 5
+  },
+  "BUF_NE": {
+    "teams": [
+      "BUF",
+      "NE"
+    ],
+    "wins": {
+      "BUF": 6,
+      "NE": 1
+    },
+    "last_5": [
+      "BUF",
+      "BUF",
+      "BUF",
+      "NE",
+      "BUF"
+    ],
+    "games_played": 7
+  },
+  "BUF_NO": {
+    "teams": [
+      "BUF",
+      "NO"
+    ],
+    "wins": {
+      "BUF": 2,
+      "NO": 1
+    },
+    "last_5": [
+      "NO",
+      "BUF",
+      "BUF"
+    ],
+    "games_played": 3
+  },
+  "BUF_NYG": {
+    "teams": [
+      "BUF",
+      "NYG"
+    ],
+    "wins": {
+      "BUF": 4,
+      "NYG": 0
+    },
+    "last_5": [
+      "BUF",
+      "BUF",
+      "BUF",
+      "BUF"
+    ],
+    "games_played": 4
+  },
+  "BUF_NYJ": {
+    "teams": [
+      "BUF",
+      "NYJ"
+    ],
+    "wins": {
+      "BUF": 4,
+      "NYJ": 3
+    },
+    "last_5": [
+      "BUF",
+      "BUF",
+      "BUF",
+      "NYJ",
+      "NYJ"
+    ],
+    "games_played": 7
+  },
+  "BUF_PHI": {
+    "teams": [
+      "BUF",
+      "PHI"
+    ],
+    "wins": {
+      "BUF": 3,
+      "PHI": 1
+    },
+    "last_5": [
+      "PHI",
+      "BUF",
+      "BUF",
+      "BUF"
+    ],
+    "games_played": 4
+  },
+  "BUF_PIT": {
+    "teams": [
+      "BUF",
+      "PIT"
+    ],
+    "wins": {
+      "BUF": 3,
+      "PIT": 1
+    },
+    "last_5": [
+      "BUF",
+      "BUF",
+      "PIT",
+      "BUF"
+    ],
+    "games_played": 4
+  },
+  "BUF_SEA": {
+    "teams": [
+      "BUF",
+      "SEA"
+    ],
+    "wins": {
+      "BUF": 1,
+      "SEA": 3
+    },
+    "last_5": [
+      "SEA",
+      "SEA",
+      "SEA",
+      "BUF"
+    ],
+    "games_played": 4
+  },
+  "BUF_SF": {
+    "teams": [
+      "BUF",
+      "SF"
+    ],
+    "wins": {
+      "BUF": 1,
+      "SF": 4
+    },
+    "last_5": [
+      "SF",
+      "SF",
+      "BUF",
+      "SF",
+      "SF"
+    ],
+    "games_played": 5
+  },
+  "BUF_TB": {
+    "teams": [
+      "BUF",
+      "TB"
+    ],
+    "wins": {
+      "BUF": 2,
+      "TB": 1
+    },
+    "last_5": [
+      "TB",
+      "BUF",
+      "BUF"
+    ],
+    "games_played": 3
+  },
+  "BUF_TEN": {
+    "teams": [
+      "BUF",
+      "TEN"
+    ],
+    "wins": {
+      "BUF": 1,
+      "TEN": 3
+    },
+    "last_5": [
+      "TEN",
+      "TEN",
+      "TEN",
+      "BUF"
+    ],
+    "games_played": 4
+  },
+  "BUF_WAS": {
+    "teams": [
+      "BUF",
+      "WAS"
+    ],
+    "wins": {
+      "BUF": 3,
+      "WAS": 1
+    },
+    "last_5": [
+      "BUF",
+      "WAS",
+      "BUF",
+      "BUF"
+    ],
+    "games_played": 4
+  },
+  "CAR_CHI": {
+    "teams": [
+      "CAR",
+      "CHI"
+    ],
+    "wins": {
+      "CAR": 1,
+      "CHI": 1
+    },
+    "last_5": [
+      "CAR",
+      "CHI"
+    ],
+    "games_played": 2
+  },
+  "CAR_CIN": {
+    "teams": [
+      "CAR",
+      "CIN"
+    ],
+    "wins": {
+      "CAR": 2,
+      "CIN": 3
+    },
+    "last_5": [
+      "CIN",
+      "CIN",
+      "CIN",
+      "CAR",
+      "CAR"
+    ],
+    "games_played": 5
+  },
+  "CAR_CLE": {
+    "teams": [
+      "CAR",
+      "CLE"
+    ],
+    "wins": {
+      "CAR": 1,
+      "CLE": 3
+    },
+    "last_5": [
+      "CLE",
+      "CLE",
+      "CLE",
+      "CAR"
+    ],
+    "games_played": 4
+  },
+  "CAR_DAL": {
+    "teams": [
+      "CAR",
+      "DAL"
+    ],
+    "wins": {
+      "CAR": 0,
+      "DAL": 3
+    },
+    "last_5": [
+      "DAL",
+      "DAL",
+      "DAL"
+    ],
+    "games_played": 3
+  },
+  "CAR_DEN": {
+    "teams": [
+      "CAR",
+      "DEN"
+    ],
+    "wins": {
+      "CAR": 1,
+      "DEN": 4
+    },
+    "last_5": [
+      "CAR",
+      "DEN",
+      "DEN",
+      "DEN",
+      "DEN"
+    ],
+    "games_played": 5
+  },
+  "CAR_DET": {
+    "teams": [
+      "CAR",
+      "DET"
+    ],
+    "wins": {
+      "CAR": 1,
+      "DET": 1
+    },
+    "last_5": [
+      "CAR",
+      "DET"
+    ],
+    "games_played": 2
+  },
+  "CAR_GB": {
+    "teams": [
+      "CAR",
+      "GB"
+    ],
+    "wins": {
+      "CAR": 1,
+      "GB": 1
+    },
+    "last_5": [
+      "GB",
+      "CAR"
+    ],
+    "games_played": 2
+  },
+  "CAR_HOU": {
+    "teams": [
+      "CAR",
+      "HOU"
+    ],
+    "wins": {
+      "CAR": 3,
+      "HOU": 2
+    },
+    "last_5": [
+      "CAR",
+      "HOU",
+      "CAR",
+      "HOU",
+      "CAR"
+    ],
+    "games_played": 5
+  },
+  "CAR_IND": {
+    "teams": [
+      "CAR",
+      "IND"
+    ],
+    "wins": {
+      "CAR": 0,
+      "IND": 3
+    },
+    "last_5": [
+      "IND",
+      "IND",
+      "IND"
+    ],
+    "games_played": 3
+  },
+  "CAR_JAX": {
+    "teams": [
+      "CAR",
+      "JAX"
+    ],
+    "wins": {
+      "CAR": 1,
+      "JAX": 2
+    },
+    "last_5": [
+      "JAX",
+      "JAX",
+      "CAR"
+    ],
+    "games_played": 3
+  },
+  "CAR_KC": {
+    "teams": [
+      "CAR",
+      "KC"
+    ],
+    "wins": {
+      "CAR": 1,
+      "KC": 4
+    },
+    "last_5": [
+      "KC",
+      "CAR",
+      "KC",
+      "KC",
+      "KC"
+    ],
+    "games_played": 5
+  },
+  "CAR_LAC": {
+    "teams": [
+      "CAR",
+      "LAC"
+    ],
+    "wins": {
+      "CAR": 2,
+      "LAC": 0
+    },
+    "last_5": [
+      "CAR",
+      "CAR"
+    ],
+    "games_played": 2
+  },
+  "CAR_LAR": {
+    "teams": [
+      "CAR",
+      "LAR"
+    ],
+    "wins": {
+      "CAR": 1,
+      "LAR": 3
+    },
+    "last_5": [
+      "CAR",
+      "LAR",
+      "LAR",
+      "LAR"
+    ],
+    "games_played": 4
+  },
+  "CAR_LV": {
+    "teams": [
+      "CAR",
+      "LV"
+    ],
+    "wins": {
+      "CAR": 2,
+      "LV": 3
+    },
+    "last_5": [
+      "CAR",
+      "LV",
+      "CAR",
+      "LV",
+      "LV"
+    ],
+    "games_played": 5
+  },
+  "CAR_MIA": {
+    "teams": [
+      "CAR",
+      "MIA"
+    ],
+    "wins": {
+      "CAR": 0,
+      "MIA": 5
+    },
+    "last_5": [
+      "MIA",
+      "MIA",
+      "MIA",
+      "MIA",
+      "MIA"
+    ],
+    "games_played": 5
+  },
+  "CAR_MIN": {
+    "teams": [
+      "CAR",
+      "MIN"
+    ],
+    "wins": {
+      "CAR": 1,
+      "MIN": 5
+    },
+    "last_5": [
+      "MIN",
+      "CAR",
+      "MIN",
+      "MIN",
+      "MIN"
+    ],
+    "games_played": 6
+  },
+  "CAR_NE": {
+    "teams": [
+      "CAR",
+      "NE"
+    ],
+    "wins": {
+      "CAR": 3,
+      "NE": 4
+    },
+    "last_5": [
+      "CAR",
+      "NE",
+      "NE",
+      "NE",
+      "CAR"
+    ],
+    "games_played": 7
+  },
+  "CAR_NO": {
+    "teams": [
+      "CAR",
+      "NO"
+    ],
+    "wins": {
+      "CAR": 2,
+      "NO": 5
+    },
+    "last_5": [
+      "NO",
+      "NO",
+      "CAR",
+      "CAR",
+      "NO"
+    ],
+    "games_played": 7
+  },
+  "CAR_NYG": {
+    "teams": [
+      "CAR",
+      "NYG"
+    ],
+    "wins": {
+      "CAR": 1,
+      "NYG": 1
+    },
+    "last_5": [
+      "CAR",
+      "NYG"
+    ],
+    "games_played": 2
+  },
+  "CAR_NYJ": {
+    "teams": [
+      "CAR",
+      "NYJ"
+    ],
+    "wins": {
+      "CAR": 0,
+      "NYJ": 0
+    },
+    "last_5": [],
+    "games_played": 0
+  },
+  "CAR_PHI": {
+    "teams": [
+      "CAR",
+      "PHI"
+    ],
+    "wins": {
+      "CAR": 0,
+      "PHI": 3
+    },
+    "last_5": [
+      "PHI",
+      "PHI",
+      "PHI"
+    ],
+    "games_played": 3
+  },
+  "CAR_PIT": {
+    "teams": [
+      "CAR",
+      "PIT"
+    ],
+    "wins": {
+      "CAR": 0,
+      "PIT": 3
+    },
+    "last_5": [
+      "PIT",
+      "PIT",
+      "PIT"
+    ],
+    "games_played": 3
+  },
+  "CAR_SEA": {
+    "teams": [
+      "CAR",
+      "SEA"
+    ],
+    "wins": {
+      "CAR": 0,
+      "SEA": 3
+    },
+    "last_5": [
+      "SEA",
+      "SEA",
+      "SEA"
+    ],
+    "games_played": 3
+  },
+  "CAR_SF": {
+    "teams": [
+      "CAR",
+      "SF"
+    ],
+    "wins": {
+      "CAR": 0,
+      "SF": 4
+    },
+    "last_5": [
+      "SF",
+      "SF",
+      "SF",
+      "SF"
+    ],
+    "games_played": 4
+  },
+  "CAR_TB": {
+    "teams": [
+      "CAR",
+      "TB"
+    ],
+    "wins": {
+      "CAR": 0,
+      "TB": 7
+    },
+    "last_5": [
+      "TB",
+      "TB",
+      "TB",
+      "TB",
+      "TB"
+    ],
+    "games_played": 7
+  },
+  "CAR_TEN": {
+    "teams": [
+      "CAR",
+      "TEN"
+    ],
+    "wins": {
+      "CAR": 0,
+      "TEN": 4
+    },
+    "last_5": [
+      "TEN",
+      "TEN",
+      "TEN",
+      "TEN"
+    ],
+    "games_played": 4
+  },
+  "CAR_WAS": {
+    "teams": [
+      "CAR",
+      "WAS"
+    ],
+    "wins": {
+      "CAR": 0,
+      "WAS": 3
+    },
+    "last_5": [
+      "WAS",
+      "WAS",
+      "WAS"
+    ],
+    "games_played": 3
+  },
+  "CHI_CIN": {
+    "teams": [
+      "CHI",
+      "CIN"
+    ],
+    "wins": {
+      "CHI": 0,
+      "CIN": 4
+    },
+    "last_5": [
+      "CIN",
+      "CIN",
+      "CIN",
+      "CIN"
+    ],
+    "games_played": 4
+  },
+  "CHI_CLE": {
+    "teams": [
+      "CHI",
+      "CLE"
+    ],
+    "wins": {
+      "CHI": 0,
+      "CLE": 5
+    },
+    "last_5": [
+      "CLE",
+      "CLE",
+      "CLE",
+      "CLE",
+      "CLE"
+    ],
+    "games_played": 5
+  },
+  "CHI_DAL": {
+    "teams": [
+      "CHI",
+      "DAL"
+    ],
+    "wins": {
+      "CHI": 0,
+      "DAL": 2
+    },
+    "last_5": [
+      "DAL",
+      "DAL"
+    ],
+    "games_played": 2
+  },
+  "CHI_DEN": {
+    "teams": [
+      "CHI",
+      "DEN"
+    ],
+    "wins": {
+      "CHI": 1,
+      "DEN": 1
+    },
+    "last_5": [
+      "CHI",
+      "DEN"
+    ],
+    "games_played": 2
+  },
+  "CHI_DET": {
+    "teams": [
+      "CHI",
+      "DET"
+    ],
+    "wins": {
+      "CHI": 0,
+      "DET": 7
+    },
+    "last_5": [
+      "DET",
+      "DET",
+      "DET",
+      "DET",
+      "DET"
+    ],
+    "games_played": 7
+  },
+  "CHI_GB": {
+    "teams": [
+      "CHI",
+      "GB"
+    ],
+    "wins": {
+      "CHI": 0,
+      "GB": 7
+    },
+    "last_5": [
+      "GB",
+      "GB",
+      "GB",
+      "GB",
+      "GB"
+    ],
+    "games_played": 7
+  },
+  "CHI_HOU": {
+    "teams": [
+      "CHI",
+      "HOU"
+    ],
+    "wins": {
+      "CHI": 1,
+      "HOU": 3
+    },
+    "last_5": [
+      "HOU",
+      "CHI",
+      "HOU",
+      "HOU"
+    ],
+    "games_played": 4
+  },
+  "CHI_IND": {
+    "teams": [
+      "CHI",
+      "IND"
+    ],
+    "wins": {
+      "CHI": 0,
+      "IND": 1
+    },
+    "last_5": [
+      "IND"
+    ],
+    "games_played": 1
+  },
+  "CHI_JAX": {
+    "teams": [
+      "CHI",
+      "JAX"
+    ],
+    "wins": {
+      "CHI": 0,
+      "JAX": 1
+    },
+    "last_5": [
+      "JAX"
+    ],
+    "games_played": 1
+  },
+  "CHI_KC": {
+    "teams": [
+      "CHI",
+      "KC"
+    ],
+    "wins": {
+      "CHI": 1,
+      "KC": 2
+    },
+    "last_5": [
+      "CHI",
+      "KC",
+      "KC"
+    ],
+    "games_played": 3
+  },
+  "CHI_LAC": {
+    "teams": [
+      "CHI",
+      "LAC"
+    ],
+    "wins": {
+      "CHI": 0,
+      "LAC": 5
+    },
+    "last_5": [
+      "LAC",
+      "LAC",
+      "LAC",
+      "LAC",
+      "LAC"
+    ],
+    "games_played": 5
+  },
+  "CHI_LAR": {
+    "teams": [
+      "CHI",
+      "LAR"
+    ],
+    "wins": {
+      "CHI": 0,
+      "LAR": 0
+    },
+    "last_5": [],
+    "games_played": 0
+  },
+  "CHI_LV": {
+    "teams": [
+      "CHI",
+      "LV"
+    ],
+    "wins": {
+      "CHI": 0,
+      "LV": 4
+    },
+    "last_5": [
+      "LV",
+      "LV",
+      "LV",
+      "LV"
+    ],
+    "games_played": 4
+  },
+  "CHI_MIA": {
+    "teams": [
+      "CHI",
+      "MIA"
+    ],
+    "wins": {
+      "CHI": 1,
+      "MIA": 3
+    },
+    "last_5": [
+      "CHI",
+      "MIA",
+      "MIA",
+      "MIA"
+    ],
+    "games_played": 4
+  },
+  "CHI_MIN": {
+    "teams": [
+      "CHI",
+      "MIN"
+    ],
+    "wins": {
+      "CHI": 4,
+      "MIN": 3
+    },
+    "last_5": [
+      "CHI",
+      "CHI",
+      "MIN",
+      "CHI",
+      "MIN"
+    ],
+    "games_played": 7
+  },
+  "CHI_NE": {
+    "teams": [
+      "CHI",
+      "NE"
+    ],
+    "wins": {
+      "CHI": 4,
+      "NE": 1
+    },
+    "last_5": [
+      "CHI",
+      "CHI",
+      "CHI",
+      "CHI",
+      "NE"
+    ],
+    "games_played": 5
+  },
+  "CHI_NO": {
+    "teams": [
+      "CHI",
+      "NO"
+    ],
+    "wins": {
+      "CHI": 1,
+      "NO": 3
+    },
+    "last_5": [
+      "NO",
+      "NO",
+      "CHI",
+      "NO"
+    ],
+    "games_played": 4
+  },
+  "CHI_NYG": {
+    "teams": [
+      "CHI",
+      "NYG"
+    ],
+    "wins": {
+      "CHI": 0,
+      "NYG": 2
+    },
+    "last_5": [
+      "NYG",
+      "NYG"
+    ],
+    "games_played": 2
+  },
+  "CHI_NYJ": {
+    "teams": [
+      "CHI",
+      "NYJ"
+    ],
+    "wins": {
+      "CHI": 2,
+      "NYJ": 5
+    },
+    "last_5": [
+      "CHI",
+      "NYJ",
+      "NYJ",
+      "NYJ",
+      "NYJ"
+    ],
+    "games_played": 7
+  },
+  "CHI_PHI": {
+    "teams": [
+      "CHI",
+      "PHI"
+    ],
+    "wins": {
+      "CHI": 0,
+      "PHI": 4
+    },
+    "last_5": [
+      "PHI",
+      "PHI",
+      "PHI",
+      "PHI"
+    ],
+    "games_played": 4
+  },
+  "CHI_PIT": {
+    "teams": [
+      "CHI",
+      "PIT"
+    ],
+    "wins": {
+      "CHI": 0,
+      "PIT": 3
+    },
+    "last_5": [
+      "PIT",
+      "PIT",
+      "PIT"
+    ],
+    "games_played": 3
+  },
+  "CHI_SEA": {
+    "teams": [
+      "CHI",
+      "SEA"
+    ],
+    "wins": {
+      "CHI": 1,
+      "SEA": 5
+    },
+    "last_5": [
+      "CHI",
+      "SEA",
+      "SEA",
+      "SEA",
+      "SEA"
+    ],
+    "games_played": 6
+  },
+  "CHI_SF": {
+    "teams": [
+      "CHI",
+      "SF"
+    ],
+    "wins": {
+      "CHI": 0,
+      "SF": 3
+    },
+    "last_5": [
+      "SF",
+      "SF",
+      "SF"
+    ],
+    "games_played": 3
+  },
+  "CHI_TB": {
+    "teams": [
+      "CHI",
+      "TB"
+    ],
+    "wins": {
+      "CHI": 1,
+      "TB": 3
+    },
+    "last_5": [
+      "TB",
+      "CHI",
+      "TB",
+      "TB"
+    ],
+    "games_played": 4
+  },
+  "CHI_TEN": {
+    "teams": [
+      "CHI",
+      "TEN"
+    ],
+    "wins": {
+      "CHI": 1,
+      "TEN": 3
+    },
+    "last_5": [
+      "TEN",
+      "TEN",
+      "CHI",
+      "TEN"
+    ],
+    "games_played": 4
+  },
+  "CHI_WAS": {
+    "teams": [
+      "CHI",
+      "WAS"
+    ],
+    "wins": {
+      "CHI": 2,
+      "WAS": 0
+    },
+    "last_5": [
+      "CHI",
+      "CHI"
+    ],
+    "games_played": 2
+  },
+  "CIN_CLE": {
+    "teams": [
+      "CIN",
+      "CLE"
+    ],
+    "wins": {
+      "CIN": 6,
+      "CLE": 1
+    },
+    "last_5": [
+      "CLE",
+      "CIN",
+      "CIN",
+      "CIN",
+      "CIN"
+    ],
+    "games_played": 7
+  },
+  "CIN_DAL": {
+    "teams": [
+      "CIN",
+      "DAL"
+    ],
+    "wins": {
+      "CIN": 2,
+      "DAL": 1
+    },
+    "last_5": [
+      "CIN",
+      "DAL",
+      "CIN"
+    ],
+    "games_played": 3
+  },
+  "CIN_DEN": {
+    "teams": [
+      "CIN",
+      "DEN"
+    ],
+    "wins": {
+      "CIN": 2,
+      "DEN": 2
+    },
+    "last_5": [
+      "DEN",
+      "CIN",
+      "DEN",
+      "CIN"
+    ],
+    "games_played": 4
+  },
+  "CIN_DET": {
+    "teams": [
+      "CIN",
+      "DET"
+    ],
+    "wins": {
+      "CIN": 3,
+      "DET": 2
+    },
+    "last_5": [
+      "CIN",
+      "CIN",
+      "DET",
+      "CIN",
+      "DET"
+    ],
+    "games_played": 5
+  },
+  "CIN_GB": {
+    "teams": [
+      "CIN",
+      "GB"
+    ],
+    "wins": {
+      "CIN": 1,
+      "GB": 2
+    },
+    "last_5": [
+      "GB",
+      "GB",
+      "CIN"
+    ],
+    "games_played": 3
+  },
+  "CIN_HOU": {
+    "teams": [
+      "CIN",
+      "HOU"
+    ],
+    "wins": {
+      "CIN": 2,
+      "HOU": 1
+    },
+    "last_5": [
+      "CIN",
+      "CIN",
+      "HOU"
+    ],
+    "games_played": 3
+  },
+  "CIN_IND": {
+    "teams": [
+      "CIN",
+      "IND"
+    ],
+    "wins": {
+      "CIN": 1,
+      "IND": 2
+    },
+    "last_5": [
+      "IND",
+      "CIN",
+      "IND"
+    ],
+    "games_played": 3
+  },
+  "CIN_JAX": {
+    "teams": [
+      "CIN",
+      "JAX"
+    ],
+    "wins": {
+      "CIN": 3,
+      "JAX": 1
+    },
+    "last_5": [
+      "CIN",
+      "JAX",
+      "CIN",
+      "CIN"
+    ],
+    "games_played": 4
+  },
+  "CIN_KC": {
+    "teams": [
+      "CIN",
+      "KC"
+    ],
+    "wins": {
+      "CIN": 1,
+      "KC": 2
+    },
+    "last_5": [
+      "KC",
+      "KC",
+      "CIN"
+    ],
+    "games_played": 3
+  },
+  "CIN_LAC": {
+    "teams": [
+      "CIN",
+      "LAC"
+    ],
+    "wins": {
+      "CIN": 1,
+      "LAC": 3
+    },
+    "last_5": [
+      "LAC",
+      "LAC",
+      "CIN",
+      "LAC"
+    ],
+    "games_played": 4
+  },
+  "CIN_LAR": {
+    "teams": [
+      "CIN",
+      "LAR"
+    ],
+    "wins": {
+      "CIN": 3,
+      "LAR": 0
+    },
+    "last_5": [
+      "CIN",
+      "CIN",
+      "CIN"
+    ],
+    "games_played": 3
+  },
+  "CIN_LV": {
+    "teams": [
+      "CIN",
+      "LV"
+    ],
+    "wins": {
+      "CIN": 4,
+      "LV": 1
+    },
+    "last_5": [
+      "CIN",
+      "CIN",
+      "CIN",
+      "LV",
+      "CIN"
+    ],
+    "games_played": 5
+  },
+  "CIN_MIA": {
+    "teams": [
+      "CIN",
+      "MIA"
+    ],
+    "wins": {
+      "CIN": 2,
+      "MIA": 1
+    },
+    "last_5": [
+      "CIN",
+      "MIA",
+      "CIN"
+    ],
+    "games_played": 3
+  },
+  "CIN_MIN": {
+    "teams": [
+      "CIN",
+      "MIN"
+    ],
+    "wins": {
+      "CIN": 2,
+      "MIN": 1
+    },
+    "last_5": [
+      "CIN",
+      "CIN",
+      "MIN"
+    ],
+    "games_played": 3
+  },
+  "CIN_NE": {
+    "teams": [
+      "CIN",
+      "NE"
+    ],
+    "wins": {
+      "CIN": 5,
+      "NE": 0
+    },
+    "last_5": [
+      "CIN",
+      "CIN",
+      "CIN",
+      "CIN",
+      "CIN"
+    ],
+    "games_played": 5
+  },
+  "CIN_NO": {
+    "teams": [
+      "CIN",
+      "NO"
+    ],
+    "wins": {
+      "CIN": 2,
+      "NO": 0
+    },
+    "last_5": [
+      "CIN",
+      "CIN"
+    ],
+    "games_played": 2
+  },
+  "CIN_NYG": {
+    "teams": [
+      "CIN",
+      "NYG"
+    ],
+    "wins": {
+      "CIN": 3,
+      "NYG": 0
+    },
+    "last_5": [
+      "CIN",
+      "CIN",
+      "CIN"
+    ],
+    "games_played": 3
+  },
+  "CIN_NYJ": {
+    "teams": [
+      "CIN",
+      "NYJ"
+    ],
+    "wins": {
+      "CIN": 3,
+      "NYJ": 0
+    },
+    "last_5": [
+      "CIN",
+      "CIN",
+      "CIN"
+    ],
+    "games_played": 3
+  },
+  "CIN_PHI": {
+    "teams": [
+      "CIN",
+      "PHI"
+    ],
+    "wins": {
+      "CIN": 3,
+      "PHI": 0
+    },
+    "last_5": [
+      "CIN",
+      "CIN",
+      "CIN"
+    ],
+    "games_played": 3
+  },
+  "CIN_PIT": {
+    "teams": [
+      "CIN",
+      "PIT"
+    ],
+    "wins": {
+      "CIN": 5,
+      "PIT": 2
+    },
+    "last_5": [
+      "CIN",
+      "CIN",
+      "PIT",
+      "PIT",
+      "CIN"
+    ],
+    "games_played": 7
+  },
+  "CIN_SEA": {
+    "teams": [
+      "CIN",
+      "SEA"
+    ],
+    "wins": {
+      "CIN": 1,
+      "SEA": 1
+    },
+    "last_5": [
+      "SEA",
+      "CIN"
+    ],
+    "games_played": 2
+  },
+  "CIN_SF": {
+    "teams": [
+      "CIN",
+      "SF"
+    ],
+    "wins": {
+      "CIN": 0,
+      "SF": 5
+    },
+    "last_5": [
+      "SF",
+      "SF",
+      "SF",
+      "SF",
+      "SF"
+    ],
+    "games_played": 5
+  },
+  "CIN_TB": {
+    "teams": [
+      "CIN",
+      "TB"
+    ],
+    "wins": {
+      "CIN": 2,
+      "TB": 2
+    },
+    "last_5": [
+      "CIN",
+      "TB",
+      "TB",
+      "CIN"
+    ],
+    "games_played": 4
+  },
+  "CIN_TEN": {
+    "teams": [
+      "CIN",
+      "TEN"
+    ],
+    "wins": {
+      "CIN": 1,
+      "TEN": 1
+    },
+    "last_5": [
+      "TEN",
+      "CIN"
+    ],
+    "games_played": 2
+  },
+  "CIN_WAS": {
+    "teams": [
+      "CIN",
+      "WAS"
+    ],
+    "wins": {
+      "CIN": 3,
+      "WAS": 0
+    },
+    "last_5": [
+      "CIN",
+      "CIN",
+      "CIN"
+    ],
+    "games_played": 3
+  },
+  "CLE_DAL": {
+    "teams": [
+      "CLE",
+      "DAL"
+    ],
+    "wins": {
+      "CLE": 0,
+      "DAL": 2
+    },
+    "last_5": [
+      "DAL",
+      "DAL"
+    ],
+    "games_played": 2
+  },
+  "CLE_DEN": {
+    "teams": [
+      "CLE",
+      "DEN"
+    ],
+    "wins": {
+      "CLE": 0,
+      "DEN": 4
+    },
+    "last_5": [
+      "DEN",
+      "DEN",
+      "DEN",
+      "DEN"
+    ],
+    "games_played": 4
+  },
+  "CLE_DET": {
+    "teams": [
+      "CLE",
+      "DET"
+    ],
+    "wins": {
+      "CLE": 0,
+      "DET": 3
+    },
+    "last_5": [
+      "DET",
+      "DET",
+      "DET"
+    ],
+    "games_played": 3
+  },
+  "CLE_GB": {
+    "teams": [
+      "CLE",
+      "GB"
+    ],
+    "wins": {
+      "CLE": 4,
+      "GB": 1
+    },
+    "last_5": [
+      "CLE",
+      "CLE",
+      "CLE",
+      "CLE",
+      "GB"
+    ],
+    "games_played": 5
+  },
+  "CLE_HOU": {
+    "teams": [
+      "CLE",
+      "HOU"
+    ],
+    "wins": {
+      "CLE": 0,
+      "HOU": 3
+    },
+    "last_5": [
+      "HOU",
+      "HOU",
+      "HOU"
+    ],
+    "games_played": 3
+  },
+  "CLE_IND": {
+    "teams": [
+      "CLE",
+      "IND"
+    ],
+    "wins": {
+      "CLE": 4,
+      "IND": 0
+    },
+    "last_5": [
+      "CLE",
+      "CLE",
+      "CLE",
+      "CLE"
+    ],
+    "games_played": 4
+  },
+  "CLE_JAX": {
+    "teams": [
+      "CLE",
+      "JAX"
+    ],
+    "wins": {
+      "CLE": 4,
+      "JAX": 2
+    },
+    "last_5": [
+      "JAX",
+      "JAX",
+      "CLE",
+      "CLE",
+      "CLE"
+    ],
+    "games_played": 6
+  },
+  "CLE_KC": {
+    "teams": [
+      "CLE",
+      "KC"
+    ],
+    "wins": {
+      "CLE": 2,
+      "KC": 3
+    },
+    "last_5": [
+      "KC",
+      "CLE",
+      "KC",
+      "CLE",
+      "KC"
+    ],
+    "games_played": 5
+  },
+  "CLE_LAC": {
+    "teams": [
+      "CLE",
+      "LAC"
+    ],
+    "wins": {
+      "CLE": 3,
+      "LAC": 1
+    },
+    "last_5": [
+      "CLE",
+      "LAC",
+      "CLE",
+      "CLE"
+    ],
+    "games_played": 4
+  },
+  "CLE_LAR": {
+    "teams": [
+      "CLE",
+      "LAR"
+    ],
+    "wins": {
+      "CLE": 1,
+      "LAR": 0
+    },
+    "last_5": [
+      "CLE"
+    ],
+    "games_played": 1
+  },
+  "CLE_LV": {
+    "teams": [
+      "CLE",
+      "LV"
+    ],
+    "wins": {
+      "CLE": 3,
+      "LV": 3
+    },
+    "last_5": [
+      "CLE",
+      "CLE",
+      "LV",
+      "CLE",
+      "LV"
+    ],
+    "games_played": 6
+  },
+  "CLE_MIA": {
+    "teams": [
+      "CLE",
+      "MIA"
+    ],
+    "wins": {
+      "CLE": 1,
+      "MIA": 2
+    },
+    "last_5": [
+      "CLE",
+      "MIA",
+      "MIA"
+    ],
+    "games_played": 3
+  },
+  "CLE_MIN": {
+    "teams": [
+      "CLE",
+      "MIN"
+    ],
+    "wins": {
+      "CLE": 0,
+      "MIN": 1
+    },
+    "last_5": [
+      "MIN"
+    ],
+    "games_played": 1
+  },
+  "CLE_NE": {
+    "teams": [
+      "CLE",
+      "NE"
+    ],
+    "wins": {
+      "CLE": 0,
+      "NE": 3
+    },
+    "last_5": [
+      "NE",
+      "NE",
+      "NE"
+    ],
+    "games_played": 3
+  },
+  "CLE_NO": {
+    "teams": [
+      "CLE",
+      "NO"
+    ],
+    "wins": {
+      "CLE": 1,
+      "NO": 1
+    },
+    "last_5": [
+      "CLE",
+      "NO"
+    ],
+    "games_played": 2
+  },
+  "CLE_NYG": {
+    "teams": [
+      "CLE",
+      "NYG"
+    ],
+    "wins": {
+      "CLE": 2,
+      "NYG": 3
+    },
+    "last_5": [
+      "NYG",
+      "CLE",
+      "NYG",
+      "CLE",
+      "NYG"
+    ],
+    "games_played": 5
+  },
+  "CLE_NYJ": {
+    "teams": [
+      "CLE",
+      "NYJ"
+    ],
+    "wins": {
+      "CLE": 0,
+      "NYJ": 2
+    },
+    "last_5": [
+      "NYJ",
+      "NYJ"
+    ],
+    "games_played": 2
+  },
+  "CLE_PHI": {
+    "teams": [
+      "CLE",
+      "PHI"
+    ],
+    "wins": {
+      "CLE": 0,
+      "PHI": 3
+    },
+    "last_5": [
+      "PHI",
+      "PHI",
+      "PHI"
+    ],
+    "games_played": 3
+  },
+  "CLE_PIT": {
+    "teams": [
+      "CLE",
+      "PIT"
+    ],
+    "wins": {
+      "CLE": 4,
+      "PIT": 3
+    },
+    "last_5": [
+      "PIT",
+      "CLE",
+      "PIT",
+      "CLE",
+      "CLE"
+    ],
+    "games_played": 7
+  },
+  "CLE_SEA": {
+    "teams": [
+      "CLE",
+      "SEA"
+    ],
+    "wins": {
+      "CLE": 4,
+      "SEA": 0
+    },
+    "last_5": [
+      "CLE",
+      "CLE",
+      "CLE",
+      "CLE"
+    ],
+    "games_played": 4
+  },
+  "CLE_SF": {
+    "teams": [
+      "CLE",
+      "SF"
+    ],
+    "wins": {
+      "CLE": 1,
+      "SF": 3
+    },
+    "last_5": [
+      "CLE",
+      "SF",
+      "SF",
+      "SF"
+    ],
+    "games_played": 4
+  },
+  "CLE_TB": {
+    "teams": [
+      "CLE",
+      "TB"
+    ],
+    "wins": {
+      "CLE": 1,
+      "TB": 1
+    },
+    "last_5": [
+      "CLE",
+      "TB"
+    ],
+    "games_played": 2
+  },
+  "CLE_TEN": {
+    "teams": [
+      "CLE",
+      "TEN"
+    ],
+    "wins": {
+      "CLE": 3,
+      "TEN": 1
+    },
+    "last_5": [
+      "CLE",
+      "CLE",
+      "TEN",
+      "CLE"
+    ],
+    "games_played": 4
+  },
+  "CLE_WAS": {
+    "teams": [
+      "CLE",
+      "WAS"
+    ],
+    "wins": {
+      "CLE": 4,
+      "WAS": 1
+    },
+    "last_5": [
+      "CLE",
+      "CLE",
+      "CLE",
+      "WAS",
+      "CLE"
+    ],
+    "games_played": 5
+  },
+  "DAL_DEN": {
+    "teams": [
+      "DAL",
+      "DEN"
+    ],
+    "wins": {
+      "DAL": 4,
+      "DEN": 1
+    },
+    "last_5": [
+      "DAL",
+      "DAL",
+      "DEN",
+      "DAL",
+      "DAL"
+    ],
+    "games_played": 5
+  },
+  "DAL_DET": {
+    "teams": [
+      "DAL",
+      "DET"
+    ],
+    "wins": {
+      "DAL": 4,
+      "DET": 0
+    },
+    "last_5": [
+      "DAL",
+      "DAL",
+      "DAL",
+      "DAL"
+    ],
+    "games_played": 4
+  },
+  "DAL_GB": {
+    "teams": [
+      "DAL",
+      "GB"
+    ],
+    "wins": {
+      "DAL": 2,
+      "GB": 1
+    },
+    "last_5": [
+      "GB",
+      "DAL",
+      "DAL"
+    ],
+    "games_played": 3
+  },
+  "DAL_HOU": {
+    "teams": [
+      "DAL",
+      "HOU"
+    ],
+    "wins": {
+      "DAL": 4,
+      "HOU": 1
+    },
+    "last_5": [
+      "HOU",
+      "DAL",
+      "DAL",
+      "DAL",
+      "DAL"
+    ],
+    "games_played": 5
+  },
+  "DAL_IND": {
+    "teams": [
+      "DAL",
+      "IND"
+    ],
+    "wins": {
+      "DAL": 2,
+      "IND": 2
+    },
+    "last_5": [
+      "IND",
+      "DAL",
+      "IND",
+      "DAL"
+    ],
+    "games_played": 4
+  },
+  "DAL_JAX": {
+    "teams": [
+      "DAL",
+      "JAX"
+    ],
+    "wins": {
+      "DAL": 3,
+      "JAX": 1
+    },
+    "last_5": [
+      "JAX",
+      "DAL",
+      "DAL",
+      "DAL"
+    ],
+    "games_played": 4
+  },
+  "DAL_KC": {
+    "teams": [
+      "DAL",
+      "KC"
+    ],
+    "wins": {
+      "DAL": 3,
+      "KC": 0
+    },
+    "last_5": [
+      "DAL",
+      "DAL",
+      "DAL"
+    ],
+    "games_played": 3
+  },
+  "DAL_LAC": {
+    "teams": [
+      "DAL",
+      "LAC"
+    ],
+    "wins": {
+      "DAL": 3,
+      "LAC": 1
+    },
+    "last_5": [
+      "DAL",
+      "LAC",
+      "DAL",
+      "DAL"
+    ],
+    "games_played": 4
+  },
+  "DAL_LAR": {
+    "teams": [
+      "DAL",
+      "LAR"
+    ],
+    "wins": {
+      "DAL": 3,
+      "LAR": 1
+    },
+    "last_5": [
+      "LAR",
+      "DAL",
+      "DAL",
+      "DAL"
+    ],
+    "games_played": 4
+  },
+  "DAL_LV": {
+    "teams": [
+      "DAL",
+      "LV"
+    ],
+    "wins": {
+      "DAL": 2,
+      "LV": 2
+    },
+    "last_5": [
+      "LV",
+      "DAL",
+      "LV",
+      "DAL"
+    ],
+    "games_played": 4
+  },
+  "DAL_MIA": {
+    "teams": [
+      "DAL",
+      "MIA"
+    ],
+    "wins": {
+      "DAL": 3,
+      "MIA": 0
+    },
+    "last_5": [
+      "DAL",
+      "DAL",
+      "DAL"
+    ],
+    "games_played": 3
+  },
+  "DAL_MIN": {
+    "teams": [
+      "DAL",
+      "MIN"
+    ],
+    "wins": {
+      "DAL": 2,
+      "MIN": 2
+    },
+    "last_5": [
+      "DAL",
+      "MIN",
+      "DAL",
+      "MIN"
+    ],
+    "games_played": 4
+  },
+  "DAL_NE": {
+    "teams": [
+      "DAL",
+      "NE"
+    ],
+    "wins": {
+      "DAL": 2,
+      "NE": 1
+    },
+    "last_5": [
+      "DAL",
+      "NE",
+      "DAL"
+    ],
+    "games_played": 3
+  },
+  "DAL_NO": {
+    "teams": [
+      "DAL",
+      "NO"
+    ],
+    "wins": {
+      "DAL": 3,
+      "NO": 2
+    },
+    "last_5": [
+      "NO",
+      "NO",
+      "DAL",
+      "DAL",
+      "DAL"
+    ],
+    "games_played": 5
+  },
+  "DAL_NYG": {
+    "teams": [
+      "DAL",
+      "NYG"
+    ],
+    "wins": {
+      "DAL": 5,
+      "NYG": 2
+    },
+    "last_5": [
+      "NYG",
+      "DAL",
+      "NYG",
+      "DAL",
+      "DAL"
+    ],
+    "games_played": 7
+  },
+  "DAL_NYJ": {
+    "teams": [
+      "DAL",
+      "NYJ"
+    ],
+    "wins": {
+      "DAL": 3,
+      "NYJ": 1
+    },
+    "last_5": [
+      "DAL",
+      "DAL",
+      "NYJ",
+      "DAL"
+    ],
+    "games_played": 4
+  },
+  "DAL_PHI": {
+    "teams": [
+      "DAL",
+      "PHI"
+    ],
+    "wins": {
+      "DAL": 6,
+      "PHI": 1
+    },
+    "last_5": [
+      "DAL",
+      "PHI",
+      "DAL",
+      "DAL",
+      "DAL"
+    ],
+    "games_played": 7
+  },
+  "DAL_PIT": {
+    "teams": [
+      "DAL",
+      "PIT"
+    ],
+    "wins": {
+      "DAL": 1,
+      "PIT": 1
+    },
+    "last_5": [
+      "DAL",
+      "PIT"
+    ],
+    "games_played": 2
+  },
+  "DAL_SEA": {
+    "teams": [
+      "DAL",
+      "SEA"
+    ],
+    "wins": {
+      "DAL": 4,
+      "SEA": 1
+    },
+    "last_5": [
+      "DAL",
+      "DAL",
+      "DAL",
+      "SEA",
+      "DAL"
+    ],
+    "games_played": 5
+  },
+  "DAL_SF": {
+    "teams": [
+      "DAL",
+      "SF"
+    ],
+    "wins": {
+      "DAL": 1,
+      "SF": 2
+    },
+    "last_5": [
+      "SF",
+      "DAL",
+      "SF"
+    ],
+    "games_played": 3
+  },
+  "DAL_TB": {
+    "teams": [
+      "DAL",
+      "TB"
+    ],
+    "wins": {
+      "DAL": 4,
+      "TB": 2
+    },
+    "last_5": [
+      "TB",
+      "DAL",
+      "TB",
+      "DAL",
+      "DAL"
+    ],
+    "games_played": 6
+  },
+  "DAL_TEN": {
+    "teams": [
+      "DAL",
+      "TEN"
+    ],
+    "wins": {
+      "DAL": 2,
+      "TEN": 1
+    },
+    "last_5": [
+      "DAL",
+      "DAL",
+      "TEN"
+    ],
+    "games_played": 3
+  },
+  "DAL_WAS": {
+    "teams": [
+      "DAL",
+      "WAS"
+    ],
+    "wins": {
+      "DAL": 6,
+      "WAS": 1
+    },
+    "last_5": [
+      "DAL",
+      "WAS",
+      "DAL",
+      "DAL",
+      "DAL"
+    ],
+    "games_played": 7
+  },
+  "DEN_DET": {
+    "teams": [
+      "DEN",
+      "DET"
+    ],
+    "wins": {
+      "DEN": 1,
+      "DET": 0
+    },
+    "last_5": [
+      "DEN"
+    ],
+    "games_played": 1
+  },
+  "DEN_GB": {
+    "teams": [
+      "DEN",
+      "GB"
+    ],
+    "wins": {
+      "DEN": 1,
+      "GB": 2
+    },
+    "last_5": [
+      "GB",
+      "DEN",
+      "GB"
+    ],
+    "games_played": 3
+  },
+  "DEN_HOU": {
+    "teams": [
+      "DEN",
+      "HOU"
+    ],
+    "wins": {
+      "DEN": 2,
+      "HOU": 1
+    },
+    "last_5": [
+      "DEN",
+      "DEN",
+      "HOU"
+    ],
+    "games_played": 3
+  },
+  "DEN_IND": {
+    "teams": [
+      "DEN",
+      "IND"
+    ],
+    "wins": {
+      "DEN": 1,
+      "IND": 3
+    },
+    "last_5": [
+      "IND",
+      "IND",
+      "IND",
+      "DEN"
+    ],
+    "games_played": 4
+  },
+  "DEN_JAX": {
+    "teams": [
+      "DEN",
+      "JAX"
+    ],
+    "wins": {
+      "DEN": 1,
+      "JAX": 1
+    },
+    "last_5": [
+      "DEN",
+      "JAX"
+    ],
+    "games_played": 2
+  },
+  "DEN_KC": {
+    "teams": [
+      "DEN",
+      "KC"
+    ],
+    "wins": {
+      "DEN": 0,
+      "KC": 7
+    },
+    "last_5": [
+      "KC",
+      "KC",
+      "KC",
+      "KC",
+      "KC"
+    ],
+    "games_played": 7
+  },
+  "DEN_LAC": {
+    "teams": [
+      "DEN",
+      "LAC"
+    ],
+    "wins": {
+      "DEN": 3,
+      "LAC": 4
+    },
+    "last_5": [
+      "LAC",
+      "LAC",
+      "LAC",
+      "DEN",
+      "LAC"
+    ],
+    "games_played": 7
+  },
+  "DEN_LAR": {
+    "teams": [
+      "DEN",
+      "LAR"
+    ],
+    "wins": {
+      "DEN": 2,
+      "LAR": 2
+    },
+    "last_5": [
+      "DEN",
+      "LAR",
+      "DEN",
+      "LAR"
+    ],
+    "games_played": 4
+  },
+  "DEN_LV": {
+    "teams": [
+      "DEN",
+      "LV"
+    ],
+    "wins": {
+      "DEN": 4,
+      "LV": 3
+    },
+    "last_5": [
+      "DEN",
+      "LV",
+      "LV",
+      "DEN",
+      "DEN"
+    ],
+    "games_played": 7
+  },
+  "DEN_MIA": {
+    "teams": [
+      "DEN",
+      "MIA"
+    ],
+    "wins": {
+      "DEN": 0,
+      "MIA": 5
+    },
+    "last_5": [
+      "MIA",
+      "MIA",
+      "MIA",
+      "MIA",
+      "MIA"
+    ],
+    "games_played": 5
+  },
+  "DEN_MIN": {
+    "teams": [
+      "DEN",
+      "MIN"
+    ],
+    "wins": {
+      "DEN": 1,
+      "MIN": 3
+    },
+    "last_5": [
+      "MIN",
+      "DEN",
+      "MIN",
+      "MIN"
+    ],
+    "games_played": 4
+  },
+  "DEN_NE": {
+    "teams": [
+      "DEN",
+      "NE"
+    ],
+    "wins": {
+      "DEN": 2,
+      "NE": 3
+    },
+    "last_5": [
+      "NE",
+      "DEN",
+      "NE",
+      "NE",
+      "DEN"
+    ],
+    "games_played": 5
+  },
+  "DEN_NO": {
+    "teams": [
+      "DEN",
+      "NO"
+    ],
+    "wins": {
+      "DEN": 1,
+      "NO": 5
+    },
+    "last_5": [
+      "NO",
+      "DEN",
+      "NO",
+      "NO",
+      "NO"
+    ],
+    "games_played": 6
+  },
+  "DEN_NYG": {
+    "teams": [
+      "DEN",
+      "NYG"
+    ],
+    "wins": {
+      "DEN": 2,
+      "NYG": 4
+    },
+    "last_5": [
+      "NYG",
+      "NYG",
+      "DEN",
+      "NYG",
+      "NYG"
+    ],
+    "games_played": 6
+  },
+  "DEN_NYJ": {
+    "teams": [
+      "DEN",
+      "NYJ"
+    ],
+    "wins": {
+      "DEN": 2,
+      "NYJ": 2
+    },
+    "last_5": [
+      "DEN",
+      "NYJ",
+      "DEN",
+      "NYJ"
+    ],
+    "games_played": 4
+  },
+  "DEN_PHI": {
+    "teams": [
+      "DEN",
+      "PHI"
+    ],
+    "wins": {
+      "DEN": 2,
+      "PHI": 1
+    },
+    "last_5": [
+      "DEN",
+      "PHI",
+      "DEN"
+    ],
+    "games_played": 3
+  },
+  "DEN_PIT": {
+    "teams": [
+      "DEN",
+      "PIT"
+    ],
+    "wins": {
+      "DEN": 1,
+      "PIT": 1
+    },
+    "last_5": [
+      "PIT",
+      "DEN"
+    ],
+    "games_played": 2
+  },
+  "DEN_SEA": {
+    "teams": [
+      "DEN",
+      "SEA"
+    ],
+    "wins": {
+      "DEN": 2,
+      "SEA": 1
+    },
+    "last_5": [
+      "DEN",
+      "SEA",
+      "DEN"
+    ],
+    "games_played": 3
+  },
+  "DEN_SF": {
+    "teams": [
+      "DEN",
+      "SF"
+    ],
+    "wins": {
+      "DEN": 3,
+      "SF": 1
+    },
+    "last_5": [
+      "DEN",
+      "DEN",
+      "SF",
+      "DEN"
+    ],
+    "games_played": 4
+  },
+  "DEN_TB": {
+    "teams": [
+      "DEN",
+      "TB"
+    ],
+    "wins": {
+      "DEN": 1,
+      "TB": 2
+    },
+    "last_5": [
+      "TB",
+      "DEN",
+      "TB"
+    ],
+    "games_played": 3
+  },
+  "DEN_TEN": {
+    "teams": [
+      "DEN",
+      "TEN"
+    ],
+    "wins": {
+      "DEN": 1,
+      "TEN": 4
+    },
+    "last_5": [
+      "TEN",
+      "TEN",
+      "TEN",
+      "TEN",
+      "DEN"
+    ],
+    "games_played": 5
+  },
+  "DEN_WAS": {
+    "teams": [
+      "DEN",
+      "WAS"
+    ],
+    "wins": {
+      "DEN": 2,
+      "WAS": 1
+    },
+    "last_5": [
+      "DEN",
+      "DEN",
+      "WAS"
+    ],
+    "games_played": 3
+  },
+  "DET_GB": {
+    "teams": [
+      "DET",
+      "GB"
+    ],
+    "wins": {
+      "DET": 2,
+      "GB": 5
+    },
+    "last_5": [
+      "GB",
+      "DET",
+      "GB",
+      "GB",
+      "GB"
+    ],
+    "games_played": 7
+  },
+  "DET_HOU": {
+    "teams": [
+      "DET",
+      "HOU"
+    ],
+    "wins": {
+      "DET": 3,
+      "HOU": 0
+    },
+    "last_5": [
+      "DET",
+      "DET",
+      "DET"
+    ],
+    "games_played": 3
+  },
+  "DET_IND": {
+    "teams": [
+      "DET",
+      "IND"
+    ],
+    "wins": {
+      "DET": 2,
+      "IND": 0
+    },
+    "last_5": [
+      "DET",
+      "DET"
+    ],
+    "games_played": 2
+  },
+  "DET_JAX": {
+    "teams": [
+      "DET",
+      "JAX"
+    ],
+    "wins": {
+      "DET": 3,
+      "JAX": 0
+    },
+    "last_5": [
+      "DET",
+      "DET",
+      "DET"
+    ],
+    "games_played": 3
+  },
+  "DET_KC": {
+    "teams": [
+      "DET",
+      "KC"
+    ],
+    "wins": {
+      "DET": 0,
+      "KC": 3
+    },
+    "last_5": [
+      "KC",
+      "KC",
+      "KC"
+    ],
+    "games_played": 3
+  },
+  "DET_LAC": {
+    "teams": [
+      "DET",
+      "LAC"
+    ],
+    "wins": {
+      "DET": 0,
+      "LAC": 2
+    },
+    "last_5": [
+      "LAC",
+      "LAC"
+    ],
+    "games_played": 2
+  },
+  "DET_LAR": {
+    "teams": [
+      "DET",
+      "LAR"
+    ],
+    "wins": {
+      "DET": 3,
+      "LAR": 2
+    },
+    "last_5": [
+      "DET",
+      "DET",
+      "LAR",
+      "LAR",
+      "DET"
+    ],
+    "games_played": 5
+  },
+  "DET_LV": {
+    "teams": [
+      "DET",
+      "LV"
+    ],
+    "wins": {
+      "DET": 4,
+      "LV": 1
+    },
+    "last_5": [
+      "DET",
+      "DET",
+      "LV",
+      "DET",
+      "DET"
+    ],
+    "games_played": 5
+  },
+  "DET_MIA": {
+    "teams": [
+      "DET",
+      "MIA"
+    ],
+    "wins": {
+      "DET": 2,
+      "MIA": 1
+    },
+    "last_5": [
+      "DET",
+      "DET",
+      "MIA"
+    ],
+    "games_played": 3
+  },
+  "DET_MIN": {
+    "teams": [
+      "DET",
+      "MIN"
+    ],
+    "wins": {
+      "DET": 5,
+      "MIN": 2
+    },
+    "last_5": [
+      "DET",
+      "DET",
+      "MIN",
+      "DET",
+      "DET"
+    ],
+    "games_played": 7
+  },
+  "DET_NE": {
+    "teams": [
+      "DET",
+      "NE"
+    ],
+    "wins": {
+      "DET": 2,
+      "NE": 1
+    },
+    "last_5": [
+      "DET",
+      "NE",
+      "DET"
+    ],
+    "games_played": 3
+  },
+  "DET_NO": {
+    "teams": [
+      "DET",
+      "NO"
+    ],
+    "wins": {
+      "DET": 3,
+      "NO": 4
+    },
+    "last_5": [
+      "NO",
+      "NO",
+      "NO",
+      "DET",
+      "DET"
+    ],
+    "games_played": 7
+  },
+  "DET_NYG": {
+    "teams": [
+      "DET",
+      "NYG"
+    ],
+    "wins": {
+      "DET": 3,
+      "NYG": 1
+    },
+    "last_5": [
+      "DET",
+      "DET",
+      "DET",
+      "NYG"
+    ],
+    "games_played": 4
+  },
+  "DET_NYJ": {
+    "teams": [
+      "DET",
+      "NYJ"
+    ],
+    "wins": {
+      "DET": 2,
+      "NYJ": 2
+    },
+    "last_5": [
+      "NYJ",
+      "DET",
+      "DET",
+      "NYJ"
+    ],
+    "games_played": 4
+  },
+  "DET_PHI": {
+    "teams": [
+      "DET",
+      "PHI"
+    ],
+    "wins": {
+      "DET": 1,
+      "PHI": 1
+    },
+    "last_5": [
+      "DET",
+      "PHI"
+    ],
+    "games_played": 2
+  },
+  "DET_PIT": {
+    "teams": [
+      "DET",
+      "PIT"
+    ],
+    "wins": {
+      "DET": 4,
+      "PIT": 1
+    },
+    "last_5": [
+      "DET",
+      "DET",
+      "DET",
+      "DET",
+      "PIT"
+    ],
+    "games_played": 5
+  },
+  "DET_SEA": {
+    "teams": [
+      "DET",
+      "SEA"
+    ],
+    "wins": {
+      "DET": 1,
+      "SEA": 0
+    },
+    "last_5": [
+      "DET"
+    ],
+    "games_played": 1
+  },
+  "DET_SF": {
+    "teams": [
+      "DET",
+      "SF"
+    ],
+    "wins": {
+      "DET": 2,
+      "SF": 1
+    },
+    "last_5": [
+      "DET",
+      "SF",
+      "DET"
+    ],
+    "games_played": 3
+  },
+  "DET_TB": {
+    "teams": [
+      "DET",
+      "TB"
+    ],
+    "wins": {
+      "DET": 3,
+      "TB": 2
+    },
+    "last_5": [
+      "TB",
+      "DET",
+      "TB",
+      "DET",
+      "DET"
+    ],
+    "games_played": 5
+  },
+  "DET_TEN": {
+    "teams": [
+      "DET",
+      "TEN"
+    ],
+    "wins": {
+      "DET": 4,
+      "TEN": 0
+    },
+    "last_5": [
+      "DET",
+      "DET",
+      "DET",
+      "DET"
+    ],
+    "games_played": 4
+  },
+  "DET_WAS": {
+    "teams": [
+      "DET",
+      "WAS"
+    ],
+    "wins": {
+      "DET": 4,
+      "WAS": 0
+    },
+    "last_5": [
+      "DET",
+      "DET",
+      "DET",
+      "DET"
+    ],
+    "games_played": 4
+  },
+  "GB_HOU": {
+    "teams": [
+      "GB",
+      "HOU"
+    ],
+    "wins": {
+      "GB": 2,
+      "HOU": 2
+    },
+    "last_5": [
+      "HOU",
+      "GB",
+      "GB",
+      "HOU"
+    ],
+    "games_played": 4
+  },
+  "GB_IND": {
+    "teams": [
+      "GB",
+      "IND"
+    ],
+    "wins": {
+      "GB": 1,
+      "IND": 1
+    },
+    "last_5": [
+      "IND",
+      "GB"
+    ],
+    "games_played": 2
+  },
+  "GB_JAX": {
+    "teams": [
+      "GB",
+      "JAX"
+    ],
+    "wins": {
+      "GB": 2,
+      "JAX": 1
+    },
+    "last_5": [
+      "GB",
+      "JAX",
+      "GB"
+    ],
+    "games_played": 3
+  },
+  "GB_KC": {
+    "teams": [
+      "GB",
+      "KC"
+    ],
+    "wins": {
+      "GB": 3,
+      "KC": 1
+    },
+    "last_5": [
+      "GB",
+      "KC",
+      "GB",
+      "GB"
+    ],
+    "games_played": 4
+  },
+  "GB_LAC": {
+    "teams": [
+      "GB",
+      "LAC"
+    ],
+    "wins": {
+      "GB": 3,
+      "LAC": 3
+    },
+    "last_5": [
+      "GB",
+      "LAC",
+      "GB",
+      "LAC",
+      "LAC"
+    ],
+    "games_played": 6
+  },
+  "GB_LAR": {
+    "teams": [
+      "GB",
+      "LAR"
+    ],
+    "wins": {
+      "GB": 4,
+      "LAR": 1
+    },
+    "last_5": [
+      "GB",
+      "GB",
+      "GB",
+      "LAR",
+      "GB"
+    ],
+    "games_played": 5
+  },
+  "GB_LV": {
+    "teams": [
+      "GB",
+      "LV"
+    ],
+    "wins": {
+      "GB": 1,
+      "LV": 1
+    },
+    "last_5": [
+      "GB",
+      "LV"
+    ],
+    "games_played": 2
+  },
+  "GB_MIA": {
+    "teams": [
+      "GB",
+      "MIA"
+    ],
+    "wins": {
+      "GB": 4,
+      "MIA": 1
+    },
+    "last_5": [
+      "GB",
+      "GB",
+      "GB",
+      "MIA",
+      "GB"
+    ],
+    "games_played": 5
+  },
+  "GB_MIN": {
+    "teams": [
+      "GB",
+      "MIN"
+    ],
+    "wins": {
+      "GB": 5,
+      "MIN": 2
+    },
+    "last_5": [
+      "GB",
+      "GB",
+      "GB",
+      "MIN",
+      "MIN"
+    ],
+    "games_played": 7
+  },
+  "GB_NE": {
+    "teams": [
+      "GB",
+      "NE"
+    ],
+    "wins": {
+      "GB": 3,
+      "NE": 1
+    },
+    "last_5": [
+      "GB",
+      "GB",
+      "GB",
+      "NE"
+    ],
+    "games_played": 4
+  },
+  "GB_NO": {
+    "teams": [
+      "GB",
+      "NO"
+    ],
+    "wins": {
+      "GB": 2,
+      "NO": 1
+    },
+    "last_5": [
+      "NO",
+      "GB",
+      "GB"
+    ],
+    "games_played": 3
+  },
+  "GB_NYG": {
+    "teams": [
+      "GB",
+      "NYG"
+    ],
+    "wins": {
+      "GB": 3,
+      "NYG": 1
+    },
+    "last_5": [
+      "GB",
+      "GB",
+      "GB",
+      "NYG"
+    ],
+    "games_played": 4
+  },
+  "GB_NYJ": {
+    "teams": [
+      "GB",
+      "NYJ"
+    ],
+    "wins": {
+      "GB": 2,
+      "NYJ": 2
+    },
+    "last_5": [
+      "NYJ",
+      "GB",
+      "GB",
+      "NYJ"
+    ],
+    "games_played": 4
+  },
+  "GB_PHI": {
+    "teams": [
+      "GB",
+      "PHI"
+    ],
+    "wins": {
+      "GB": 1,
+      "PHI": 3
+    },
+    "last_5": [
+      "PHI",
+      "GB",
+      "PHI",
+      "PHI"
+    ],
+    "games_played": 4
+  },
+  "GB_PIT": {
+    "teams": [
+      "GB",
+      "PIT"
+    ],
+    "wins": {
+      "GB": 0,
+      "PIT": 3
+    },
+    "last_5": [
+      "PIT",
+      "PIT",
+      "PIT"
+    ],
+    "games_played": 3
+  },
+  "GB_SEA": {
+    "teams": [
+      "GB",
+      "SEA"
+    ],
+    "wins": {
+      "GB": 2,
+      "SEA": 2
+    },
+    "last_5": [
+      "GB",
+      "SEA",
+      "GB",
+      "SEA"
+    ],
+    "games_played": 4
+  },
+  "GB_SF": {
+    "teams": [
+      "GB",
+      "SF"
+    ],
+    "wins": {
+      "GB": 1,
+      "SF": 3
+    },
+    "last_5": [
+      "SF",
+      "SF",
+      "GB",
+      "SF"
+    ],
+    "games_played": 4
+  },
+  "GB_TB": {
+    "teams": [
+      "GB",
+      "TB"
+    ],
+    "wins": {
+      "GB": 2,
+      "TB": 2
+    },
+    "last_5": [
+      "TB",
+      "GB",
+      "GB",
+      "TB"
+    ],
+    "games_played": 4
+  },
+  "GB_TEN": {
+    "teams": [
+      "GB",
+      "TEN"
+    ],
+    "wins": {
+      "GB": 1,
+      "TEN": 1
+    },
+    "last_5": [
+      "TEN",
+      "GB"
+    ],
+    "games_played": 2
+  },
+  "GB_WAS": {
+    "teams": [
+      "GB",
+      "WAS"
+    ],
+    "wins": {
+      "GB": 0,
+      "WAS": 1
+    },
+    "last_5": [
+      "WAS"
+    ],
+    "games_played": 1
+  },
+  "HOU_IND": {
+    "teams": [
+      "HOU",
+      "IND"
+    ],
+    "wins": {
+      "HOU": 4,
+      "IND": 3
+    },
+    "last_5": [
+      "IND",
+      "HOU",
+      "IND",
+      "HOU",
+      "HOU"
+    ],
+    "games_played": 7
+  },
+  "HOU_JAX": {
+    "teams": [
+      "HOU",
+      "JAX"
+    ],
+    "wins": {
+      "HOU": 3,
+      "JAX": 4
+    },
+    "last_5": [
+      "JAX",
+      "HOU",
+      "HOU",
+      "HOU",
+      "JAX"
+    ],
+    "games_played": 7
+  },
+  "HOU_KC": {
+    "teams": [
+      "HOU",
+      "KC"
+    ],
+    "wins": {
+      "HOU": 2,
+      "KC": 4
+    },
+    "last_5": [
+      "KC",
+      "KC",
+      "HOU",
+      "KC",
+      "KC"
+    ],
+    "games_played": 6
+  },
+  "HOU_LAC": {
+    "teams": [
+      "HOU",
+      "LAC"
+    ],
+    "wins": {
+      "HOU": 3,
+      "LAC": 0
+    },
+    "last_5": [
+      "HOU",
+      "HOU",
+      "HOU"
+    ],
+    "games_played": 3
+  },
+  "HOU_LAR": {
+    "teams": [
+      "HOU",
+      "LAR"
+    ],
+    "wins": {
+      "HOU": 1,
+      "LAR": 1
+    },
+    "last_5": [
+      "HOU",
+      "LAR"
+    ],
+    "games_played": 2
+  },
+  "HOU_LV": {
+    "teams": [
+      "HOU",
+      "LV"
+    ],
+    "wins": {
+      "HOU": 2,
+      "LV": 1
+    },
+    "last_5": [
+      "HOU",
+      "LV",
+      "HOU"
+    ],
+    "games_played": 3
+  },
+  "HOU_MIA": {
+    "teams": [
+      "HOU",
+      "MIA"
+    ],
+    "wins": {
+      "HOU": 0,
+      "MIA": 2
+    },
+    "last_5": [
+      "MIA",
+      "MIA"
+    ],
+    "games_played": 2
+  },
+  "HOU_MIN": {
+    "teams": [
+      "HOU",
+      "MIN"
+    ],
+    "wins": {
+      "HOU": 2,
+      "MIN": 1
+    },
+    "last_5": [
+      "MIN",
+      "HOU",
+      "HOU"
+    ],
+    "games_played": 3
+  },
+  "HOU_NE": {
+    "teams": [
+      "HOU",
+      "NE"
+    ],
+    "wins": {
+      "HOU": 3,
+      "NE": 0
+    },
+    "last_5": [
+      "HOU",
+      "HOU",
+      "HOU"
+    ],
+    "games_played": 3
+  },
+  "HOU_NO": {
+    "teams": [
+      "HOU",
+      "NO"
+    ],
+    "wins": {
+      "HOU": 3,
+      "NO": 1
+    },
+    "last_5": [
+      "HOU",
+      "HOU",
+      "NO",
+      "HOU"
+    ],
+    "games_played": 4
+  },
+  "HOU_NYG": {
+    "teams": [
+      "HOU",
+      "NYG"
+    ],
+    "wins": {
+      "HOU": 5,
+      "NYG": 0
+    },
+    "last_5": [
+      "HOU",
+      "HOU",
+      "HOU",
+      "HOU",
+      "HOU"
+    ],
+    "games_played": 5
+  },
+  "HOU_NYJ": {
+    "teams": [
+      "HOU",
+      "NYJ"
+    ],
+    "wins": {
+      "HOU": 4,
+      "NYJ": 2
+    },
+    "last_5": [
+      "NYJ",
+      "HOU",
+      "NYJ",
+      "HOU",
+      "HOU"
+    ],
+    "games_played": 6
+  },
+  "HOU_PHI": {
+    "teams": [
+      "HOU",
+      "PHI"
+    ],
+    "wins": {
+      "HOU": 1,
+      "PHI": 2
+    },
+    "last_5": [
+      "PHI",
+      "HOU",
+      "PHI"
+    ],
+    "games_played": 3
+  },
+  "HOU_PIT": {
+    "teams": [
+      "HOU",
+      "PIT"
+    ],
+    "wins": {
+      "HOU": 2,
+      "PIT": 2
+    },
+    "last_5": [
+      "PIT",
+      "PIT",
+      "HOU",
+      "HOU"
+    ],
+    "games_played": 4
+  },
+  "HOU_SEA": {
+    "teams": [
+      "HOU",
+      "SEA"
+    ],
+    "wins": {
+      "HOU": 3,
+      "SEA": 1
+    },
+    "last_5": [
+      "HOU",
+      "HOU",
+      "SEA",
+      "HOU"
+    ],
+    "games_played": 4
+  },
+  "HOU_SF": {
+    "teams": [
+      "HOU",
+      "SF"
+    ],
+    "wins": {
+      "HOU": 0,
+      "SF": 0
+    },
+    "last_5": [],
+    "games_played": 0
+  },
+  "HOU_TB": {
+    "teams": [
+      "HOU",
+      "TB"
+    ],
+    "wins": {
+      "HOU": 0,
+      "TB": 1
+    },
+    "last_5": [
+      "TB"
+    ],
+    "games_played": 1
+  },
+  "HOU_TEN": {
+    "teams": [
+      "HOU",
+      "TEN"
+    ],
+    "wins": {
+      "HOU": 5,
+      "TEN": 2
+    },
+    "last_5": [
+      "TEN",
+      "HOU",
+      "HOU",
+      "TEN",
+      "HOU"
+    ],
+    "games_played": 7
+  },
+  "HOU_WAS": {
+    "teams": [
+      "HOU",
+      "WAS"
+    ],
+    "wins": {
+      "HOU": 5,
+      "WAS": 2
+    },
+    "last_5": [
+      "HOU",
+      "WAS",
+      "HOU",
+      "HOU",
+      "HOU"
+    ],
+    "games_played": 7
+  },
+  "IND_JAX": {
+    "teams": [
+      "IND",
+      "JAX"
+    ],
+    "wins": {
+      "IND": 1,
+      "JAX": 6
+    },
+    "last_5": [
+      "JAX",
+      "JAX",
+      "IND",
+      "JAX",
+      "JAX"
+    ],
+    "games_played": 7
+  },
+  "IND_KC": {
+    "teams": [
+      "IND",
+      "KC"
+    ],
+    "wins": {
+      "IND": 2,
+      "KC": 2
+    },
+    "last_5": [
+      "KC",
+      "KC",
+      "IND",
+      "IND"
+    ],
+    "games_played": 4
+  },
+  "IND_LAC": {
+    "teams": [
+      "IND",
+      "LAC"
+    ],
+    "wins": {
+      "IND": 0,
+      "LAC": 2
+    },
+    "last_5": [
+      "LAC",
+      "LAC"
+    ],
+    "games_played": 2
+  },
+  "IND_LAR": {
+    "teams": [
+      "IND",
+      "LAR"
+    ],
+    "wins": {
+      "IND": 2,
+      "LAR": 3
+    },
+    "last_5": [
+      "LAR",
+      "LAR",
+      "IND",
+      "LAR",
+      "IND"
+    ],
+    "games_played": 5
+  },
+  "IND_LV": {
+    "teams": [
+      "IND",
+      "LV"
+    ],
+    "wins": {
+      "IND": 2,
+      "LV": 3
+    },
+    "last_5": [
+      "LV",
+      "IND",
+      "IND",
+      "LV",
+      "LV"
+    ],
+    "games_played": 5
+  },
+  "IND_MIA": {
+    "teams": [
+      "IND",
+      "MIA"
+    ],
+    "wins": {
+      "IND": 0,
+      "MIA": 0
+    },
+    "last_5": [],
+    "games_played": 0
+  },
+  "IND_MIN": {
+    "teams": [
+      "IND",
+      "MIN"
+    ],
+    "wins": {
+      "IND": 1,
+      "MIN": 2
+    },
+    "last_5": [
+      "MIN",
+      "MIN",
+      "IND"
+    ],
+    "games_played": 3
+  },
+  "IND_NE": {
+    "teams": [
+      "IND",
+      "NE"
+    ],
+    "wins": {
+      "IND": 3,
+      "NE": 3
+    },
+    "last_5": [
+      "IND",
+      "IND",
+      "NE",
+      "NE",
+      "NE"
+    ],
+    "games_played": 6
+  },
+  "IND_NO": {
+    "teams": [
+      "IND",
+      "NO"
+    ],
+    "wins": {
+      "IND": 0,
+      "NO": 2
+    },
+    "last_5": [
+      "NO",
+      "NO"
+    ],
+    "games_played": 2
+  },
+  "IND_NYG": {
+    "teams": [
+      "IND",
+      "NYG"
+    ],
+    "wins": {
+      "IND": 2,
+      "NYG": 2
+    },
+    "last_5": [
+      "NYG",
+      "IND",
+      "IND",
+      "NYG"
+    ],
+    "games_played": 4
+  },
+  "IND_NYJ": {
+    "teams": [
+      "IND",
+      "NYJ"
+    ],
+    "wins": {
+      "IND": 3,
+      "NYJ": 3
+    },
+    "last_5": [
+      "NYJ",
+      "IND",
+      "NYJ",
+      "IND",
+      "NYJ"
+    ],
+    "games_played": 6
+  },
+  "IND_PHI": {
+    "teams": [
+      "IND",
+      "PHI"
+    ],
+    "wins": {
+      "IND": 4,
+      "PHI": 2
+    },
+    "last_5": [
+      "IND",
+      "IND",
+      "PHI",
+      "IND",
+      "PHI"
+    ],
+    "games_played": 6
+  },
+  "IND_PIT": {
+    "teams": [
+      "IND",
+      "PIT"
+    ],
+    "wins": {
+      "IND": 1,
+      "PIT": 2
+    },
+    "last_5": [
+      "PIT",
+      "IND",
+      "PIT"
+    ],
+    "games_played": 3
+  },
+  "IND_SEA": {
+    "teams": [
+      "IND",
+      "SEA"
+    ],
+    "wins": {
+      "IND": 2,
+      "SEA": 2
+    },
+    "last_5": [
+      "SEA",
+      "IND",
+      "IND",
+      "SEA"
+    ],
+    "games_played": 4
+  },
+  "IND_SF": {
+    "teams": [
+      "IND",
+      "SF"
+    ],
+    "wins": {
+      "IND": 1,
+      "SF": 1
+    },
+    "last_5": [
+      "SF",
+      "IND"
+    ],
+    "games_played": 2
+  },
+  "IND_TB": {
+    "teams": [
+      "IND",
+      "TB"
+    ],
+    "wins": {
+      "IND": 3,
+      "TB": 3
+    },
+    "last_5": [
+      "TB",
+      "IND",
+      "TB",
+      "IND",
+      "IND"
+    ],
+    "games_played": 6
+  },
+  "IND_TEN": {
+    "teams": [
+      "IND",
+      "TEN"
+    ],
+    "wins": {
+      "IND": 3,
+      "TEN": 4
+    },
+    "last_5": [
+      "IND",
+      "TEN",
+      "IND",
+      "TEN",
+      "TEN"
+    ],
+    "games_played": 7
+  },
+  "IND_WAS": {
+    "teams": [
+      "IND",
+      "WAS"
+    ],
+    "wins": {
+      "IND": 3,
+      "WAS": 0
+    },
+    "last_5": [
+      "IND",
+      "IND",
+      "IND"
+    ],
+    "games_played": 3
+  },
+  "JAX_KC": {
+    "teams": [
+      "JAX",
+      "KC"
+    ],
+    "wins": {
+      "JAX": 0,
+      "KC": 3
+    },
+    "last_5": [
+      "KC",
+      "KC",
+      "KC"
+    ],
+    "games_played": 3
+  },
+  "JAX_LAC": {
+    "teams": [
+      "JAX",
+      "LAC"
+    ],
+    "wins": {
+      "JAX": 0,
+      "LAC": 2
+    },
+    "last_5": [
+      "LAC",
+      "LAC"
+    ],
+    "games_played": 2
+  },
+  "JAX_LAR": {
+    "teams": [
+      "JAX",
+      "LAR"
+    ],
+    "wins": {
+      "JAX": 0,
+      "LAR": 4
+    },
+    "last_5": [
+      "LAR",
+      "LAR",
+      "LAR",
+      "LAR"
+    ],
+    "games_played": 4
+  },
+  "JAX_LV": {
+    "teams": [
+      "JAX",
+      "LV"
+    ],
+    "wins": {
+      "JAX": 1,
+      "LV": 3
+    },
+    "last_5": [
+      "LV",
+      "LV",
+      "JAX",
+      "LV"
+    ],
+    "games_played": 4
+  },
+  "JAX_MIA": {
+    "teams": [
+      "JAX",
+      "MIA"
+    ],
+    "wins": {
+      "JAX": 2,
+      "MIA": 2
+    },
+    "last_5": [
+      "MIA",
+      "JAX",
+      "JAX",
+      "MIA"
+    ],
+    "games_played": 4
+  },
+  "JAX_MIN": {
+    "teams": [
+      "JAX",
+      "MIN"
+    ],
+    "wins": {
+      "JAX": 2,
+      "MIN": 2
+    },
+    "last_5": [
+      "MIN",
+      "JAX",
+      "JAX",
+      "MIN"
+    ],
+    "games_played": 4
+  },
+  "JAX_NE": {
+    "teams": [
+      "JAX",
+      "NE"
+    ],
+    "wins": {
+      "JAX": 0,
+      "NE": 2
+    },
+    "last_5": [
+      "NE",
+      "NE"
+    ],
+    "games_played": 2
+  },
+  "JAX_NO": {
+    "teams": [
+      "JAX",
+      "NO"
+    ],
+    "wins": {
+      "JAX": 1,
+      "NO": 1
+    },
+    "last_5": [
+      "JAX",
+      "NO"
+    ],
+    "games_played": 2
+  },
+  "JAX_NYG": {
+    "teams": [
+      "JAX",
+      "NYG"
+    ],
+    "wins": {
+      "JAX": 5,
+      "NYG": 0
+    },
+    "last_5": [
+      "JAX",
+      "JAX",
+      "JAX",
+      "JAX",
+      "JAX"
+    ],
+    "games_played": 5
+  },
+  "JAX_NYJ": {
+    "teams": [
+      "JAX",
+      "NYJ"
+    ],
+    "wins": {
+      "JAX": 3,
+      "NYJ": 2
+    },
+    "last_5": [
+      "JAX",
+      "NYJ",
+      "JAX",
+      "NYJ",
+      "JAX"
+    ],
+    "games_played": 5
+  },
+  "JAX_PHI": {
+    "teams": [
+      "JAX",
+      "PHI"
+    ],
+    "wins": {
+      "JAX": 1,
+      "PHI": 5
+    },
+    "last_5": [
+      "PHI",
+      "PHI",
+      "JAX",
+      "PHI",
+      "PHI"
+    ],
+    "games_played": 6
+  },
+  "JAX_PIT": {
+    "teams": [
+      "JAX",
+      "PIT"
+    ],
+    "wins": {
+      "JAX": 2,
+      "PIT": 2
+    },
+    "last_5": [
+      "PIT",
+      "PIT",
+      "JAX",
+      "JAX"
+    ],
+    "games_played": 4
+  },
+  "JAX_SEA": {
+    "teams": [
+      "JAX",
+      "SEA"
+    ],
+    "wins": {
+      "JAX": 2,
+      "SEA": 2
+    },
+    "last_5": [
+      "JAX",
+      "JAX",
+      "SEA",
+      "SEA"
+    ],
+    "games_played": 4
+  },
+  "JAX_SF": {
+    "teams": [
+      "JAX",
+      "SF"
+    ],
+    "wins": {
+      "JAX": 0,
+      "SF": 2
+    },
+    "last_5": [
+      "SF",
+      "SF"
+    ],
+    "games_played": 2
+  },
+  "JAX_TB": {
+    "teams": [
+      "JAX",
+      "TB"
+    ],
+    "wins": {
+      "JAX": 1,
+      "TB": 3
+    },
+    "last_5": [
+      "TB",
+      "TB",
+      "TB",
+      "JAX"
+    ],
+    "games_played": 4
+  },
+  "JAX_TEN": {
+    "teams": [
+      "JAX",
+      "TEN"
+    ],
+    "wins": {
+      "JAX": 3,
+      "TEN": 4
+    },
+    "last_5": [
+      "TEN",
+      "TEN",
+      "TEN",
+      "JAX",
+      "JAX"
+    ],
+    "games_played": 7
+  },
+  "JAX_WAS": {
+    "teams": [
+      "JAX",
+      "WAS"
+    ],
+    "wins": {
+      "JAX": 2,
+      "WAS": 0
+    },
+    "last_5": [
+      "JAX",
+      "JAX"
+    ],
+    "games_played": 2
+  },
+  "KC_LAC": {
+    "teams": [
+      "KC",
+      "LAC"
+    ],
+    "wins": {
+      "KC": 5,
+      "LAC": 2
+    },
+    "last_5": [
+      "KC",
+      "KC",
+      "LAC",
+      "KC",
+      "KC"
+    ],
+    "games_played": 7
+  },
+  "KC_LAR": {
+    "teams": [
+      "KC",
+      "LAR"
+    ],
+    "wins": {
+      "KC": 2,
+      "LAR": 1
+    },
+    "last_5": [
+      "LAR",
+      "KC",
+      "KC"
+    ],
+    "games_played": 3
+  },
+  "KC_LV": {
+    "teams": [
+      "KC",
+      "LV"
+    ],
+    "wins": {
+      "KC": 7,
+      "LV": 0
+    },
+    "last_5": [
+      "KC",
+      "KC",
+      "KC",
+      "KC",
+      "KC"
+    ],
+    "games_played": 7
+  },
+  "KC_MIA": {
+    "teams": [
+      "KC",
+      "MIA"
+    ],
+    "wins": {
+      "KC": 1,
+      "MIA": 2
+    },
+    "last_5": [
+      "MIA",
+      "KC",
+      "MIA"
+    ],
+    "games_played": 3
+  },
+  "KC_MIN": {
+    "teams": [
+      "KC",
+      "MIN"
+    ],
+    "wins": {
+      "KC": 5,
+      "MIN": 0
+    },
+    "last_5": [
+      "KC",
+      "KC",
+      "KC",
+      "KC",
+      "KC"
+    ],
+    "games_played": 5
+  },
+  "KC_NE": {
+    "teams": [
+      "KC",
+      "NE"
+    ],
+    "wins": {
+      "KC": 3,
+      "NE": 0
+    },
+    "last_5": [
+      "KC",
+      "KC",
+      "KC"
+    ],
+    "games_played": 3
+  },
+  "KC_NO": {
+    "teams": [
+      "KC",
+      "NO"
+    ],
+    "wins": {
+      "KC": 3,
+      "NO": 1
+    },
+    "last_5": [
+      "KC",
+      "NO",
+      "KC",
+      "KC"
+    ],
+    "games_played": 4
+  },
+  "KC_NYG": {
+    "teams": [
+      "KC",
+      "NYG"
+    ],
+    "wins": {
+      "KC": 3,
+      "NYG": 0
+    },
+    "last_5": [
+      "KC",
+      "KC",
+      "KC"
+    ],
+    "games_played": 3
+  },
+  "KC_NYJ": {
+    "teams": [
+      "KC",
+      "NYJ"
+    ],
+    "wins": {
+      "KC": 3,
+      "NYJ": 1
+    },
+    "last_5": [
+      "KC",
+      "KC",
+      "NYJ",
+      "KC"
+    ],
+    "games_played": 4
+  },
+  "KC_PHI": {
+    "teams": [
+      "KC",
+      "PHI"
+    ],
+    "wins": {
+      "KC": 1,
+      "PHI": 0
+    },
+    "last_5": [
+      "KC"
+    ],
+    "games_played": 1
+  },
+  "KC_PIT": {
+    "teams": [
+      "KC",
+      "PIT"
+    ],
+    "wins": {
+      "KC": 2,
+      "PIT": 2
+    },
+    "last_5": [
+      "PIT",
+      "PIT",
+      "KC",
+      "KC"
+    ],
+    "games_played": 4
+  },
+  "KC_SEA": {
+    "teams": [
+      "KC",
+      "SEA"
+    ],
+    "wins": {
+      "KC": 2,
+      "SEA": 1
+    },
+    "last_5": [
+      "KC",
+      "KC",
+      "SEA"
+    ],
+    "games_played": 3
+  },
+  "KC_SF": {
+    "teams": [
+      "KC",
+      "SF"
+    ],
+    "wins": {
+      "KC": 2,
+      "SF": 1
+    },
+    "last_5": [
+      "KC",
+      "KC",
+      "SF"
+    ],
+    "games_played": 3
+  },
+  "KC_TB": {
+    "teams": [
+      "KC",
+      "TB"
+    ],
+    "wins": {
+      "KC": 0,
+      "TB": 1
+    },
+    "last_5": [
+      "TB"
+    ],
+    "games_played": 1
+  },
+  "KC_TEN": {
+    "teams": [
+      "KC",
+      "TEN"
+    ],
+    "wins": {
+      "KC": 0,
+      "TEN": 3
+    },
+    "last_5": [
+      "TEN",
+      "TEN",
+      "TEN"
+    ],
+    "games_played": 3
+  },
+  "KC_WAS": {
+    "teams": [
+      "KC",
+      "WAS"
+    ],
+    "wins": {
+      "KC": 5,
+      "WAS": 1
+    },
+    "last_5": [
+      "KC",
+      "KC",
+      "KC",
+      "KC",
+      "KC"
+    ],
+    "games_played": 6
+  },
+  "LAC_LAR": {
+    "teams": [
+      "LAC",
+      "LAR"
+    ],
+    "wins": {
+      "LAC": 0,
+      "LAR": 3
+    },
+    "last_5": [
+      "LAR",
+      "LAR",
+      "LAR"
+    ],
+    "games_played": 3
+  },
+  "LAC_LV": {
+    "teams": [
+      "LAC",
+      "LV"
+    ],
+    "wins": {
+      "LAC": 5,
+      "LV": 2
+    },
+    "last_5": [
+      "LAC",
+      "LV",
+      "LAC",
+      "LV",
+      "LAC"
+    ],
+    "games_played": 7
+  },
+  "LAC_MIA": {
+    "teams": [
+      "LAC",
+      "MIA"
+    ],
+    "wins": {
+      "LAC": 0,
+      "MIA": 4
+    },
+    "last_5": [
+      "MIA",
+      "MIA",
+      "MIA",
+      "MIA"
+    ],
+    "games_played": 4
+  },
+  "LAC_MIN": {
+    "teams": [
+      "LAC",
+      "MIN"
+    ],
+    "wins": {
+      "LAC": 3,
+      "MIN": 2
+    },
+    "last_5": [
+      "LAC",
+      "LAC",
+      "LAC",
+      "MIN",
+      "MIN"
+    ],
+    "games_played": 5
+  },
+  "LAC_NE": {
+    "teams": [
+      "LAC",
+      "NE"
+    ],
+    "wins": {
+      "LAC": 3,
+      "NE": 2
+    },
+    "last_5": [
+      "LAC",
+      "LAC",
+      "NE",
+      "NE",
+      "LAC"
+    ],
+    "games_played": 5
+  },
+  "LAC_NO": {
+    "teams": [
+      "LAC",
+      "NO"
+    ],
+    "wins": {
+      "LAC": 3,
+      "NO": 1
+    },
+    "last_5": [
+      "LAC",
+      "LAC",
+      "NO",
+      "LAC"
+    ],
+    "games_played": 4
+  },
+  "LAC_NYG": {
+    "teams": [
+      "LAC",
+      "NYG"
+    ],
+    "wins": {
+      "LAC": 1,
+      "NYG": 2
+    },
+    "last_5": [
+      "NYG",
+      "LAC",
+      "NYG"
+    ],
+    "games_played": 3
+  },
+  "LAC_NYJ": {
+    "teams": [
+      "LAC",
+      "NYJ"
+    ],
+    "wins": {
+      "LAC": 2,
+      "NYJ": 2
+    },
+    "last_5": [
+      "LAC",
+      "LAC",
+      "NYJ",
+      "NYJ"
+    ],
+    "games_played": 4
+  },
+  "LAC_PHI": {
+    "teams": [
+      "LAC",
+      "PHI"
+    ],
+    "wins": {
+      "LAC": 1,
+      "PHI": 3
+    },
+    "last_5": [
+      "LAC",
+      "PHI",
+      "PHI",
+      "PHI"
+    ],
+    "games_played": 4
+  },
+  "LAC_PIT": {
+    "teams": [
+      "LAC",
+      "PIT"
+    ],
+    "wins": {
+      "LAC": 3,
+      "PIT": 1
+    },
+    "last_5": [
+      "LAC",
+      "LAC",
+      "LAC",
+      "PIT"
+    ],
+    "games_played": 4
+  },
+  "LAC_SEA": {
+    "teams": [
+      "LAC",
+      "SEA"
+    ],
+    "wins": {
+      "LAC": 0,
+      "SEA": 3
+    },
+    "last_5": [
+      "SEA",
+      "SEA",
+      "SEA"
+    ],
+    "games_played": 3
+  },
+  "LAC_SF": {
+    "teams": [
+      "LAC",
+      "SF"
+    ],
+    "wins": {
+      "LAC": 0,
+      "SF": 2
+    },
+    "last_5": [
+      "SF",
+      "SF"
+    ],
+    "games_played": 2
+  },
+  "LAC_TB": {
+    "teams": [
+      "LAC",
+      "TB"
+    ],
+    "wins": {
+      "LAC": 0,
+      "TB": 1
+    },
+    "last_5": [
+      "TB"
+    ],
+    "games_played": 1
+  },
+  "LAC_TEN": {
+    "teams": [
+      "LAC",
+      "TEN"
+    ],
+    "wins": {
+      "LAC": 3,
+      "TEN": 1
+    },
+    "last_5": [
+      "LAC",
+      "LAC",
+      "TEN",
+      "LAC"
+    ],
+    "games_played": 4
+  },
+  "LAC_WAS": {
+    "teams": [
+      "LAC",
+      "WAS"
+    ],
+    "wins": {
+      "LAC": 0,
+      "WAS": 2
+    },
+    "last_5": [
+      "WAS",
+      "WAS"
+    ],
+    "games_played": 2
+  },
+  "LAR_LV": {
+    "teams": [
+      "LAR",
+      "LV"
+    ],
+    "wins": {
+      "LAR": 2,
+      "LV": 3
+    },
+    "last_5": [
+      "LAR",
+      "LV",
+      "LV",
+      "LV",
+      "LAR"
+    ],
+    "games_played": 5
+  },
+  "LAR_MIA": {
+    "teams": [
+      "LAR",
+      "MIA"
+    ],
+    "wins": {
+      "LAR": 2,
+      "MIA": 3
+    },
+    "last_5": [
+      "LAR",
+      "LAR",
+      "MIA",
+      "MIA",
+      "MIA"
+    ],
+    "games_played": 5
+  },
+  "LAR_MIN": {
+    "teams": [
+      "LAR",
+      "MIN"
+    ],
+    "wins": {
+      "LAR": 3,
+      "MIN": 2
+    },
+    "last_5": [
+      "MIN",
+      "MIN",
+      "LAR",
+      "LAR",
+      "LAR"
+    ],
+    "games_played": 5
+  },
+  "LAR_NE": {
+    "teams": [
+      "LAR",
+      "NE"
+    ],
+    "wins": {
+      "LAR": 1,
+      "NE": 1
+    },
+    "last_5": [
+      "LAR",
+      "NE"
+    ],
+    "games_played": 2
+  },
+  "LAR_NO": {
+    "teams": [
+      "LAR",
+      "NO"
+    ],
+    "wins": {
+      "LAR": 3,
+      "NO": 2
+    },
+    "last_5": [
+      "LAR",
+      "LAR",
+      "NO",
+      "NO",
+      "LAR"
+    ],
+    "games_played": 5
+  },
+  "LAR_NYG": {
+    "teams": [
+      "LAR",
+      "NYG"
+    ],
+    "wins": {
+      "LAR": 2,
+      "NYG": 0
+    },
+    "last_5": [
+      "LAR",
+      "LAR"
+    ],
+    "games_played": 2
+  },
+  "LAR_NYJ": {
+    "teams": [
+      "LAR",
+      "NYJ"
+    ],
+    "wins": {
+      "LAR": 0,
+      "NYJ": 2
+    },
+    "last_5": [
+      "NYJ",
+      "NYJ"
+    ],
+    "games_played": 2
+  },
+  "LAR_PHI": {
+    "teams": [
+      "LAR",
+      "PHI"
+    ],
+    "wins": {
+      "LAR": 2,
+      "PHI": 4
+    },
+    "last_5": [
+      "PHI",
+      "PHI",
+      "LAR",
+      "PHI",
+      "LAR"
+    ],
+    "games_played": 6
+  },
+  "LAR_PIT": {
+    "teams": [
+      "LAR",
+      "PIT"
+    ],
+    "wins": {
+      "LAR": 0,
+      "PIT": 3
+    },
+    "last_5": [
+      "PIT",
+      "PIT",
+      "PIT"
+    ],
+    "games_played": 3
+  },
+  "LAR_SEA": {
+    "teams": [
+      "LAR",
+      "SEA"
+    ],
+    "wins": {
+      "LAR": 5,
+      "SEA": 2
+    },
+    "last_5": [
+      "LAR",
+      "LAR",
+      "SEA",
+      "LAR",
+      "LAR"
+    ],
+    "games_played": 7
+  },
+  "LAR_SF": {
+    "teams": [
+      "LAR",
+      "SF"
+    ],
+    "wins": {
+      "LAR": 1,
+      "SF": 6
+    },
+    "last_5": [
+      "SF",
+      "LAR",
+      "SF",
+      "SF",
+      "SF"
+    ],
+    "games_played": 7
+  },
+  "LAR_TB": {
+    "teams": [
+      "LAR",
+      "TB"
+    ],
+    "wins": {
+      "LAR": 2,
+      "TB": 3
+    },
+    "last_5": [
+      "LAR",
+      "TB",
+      "TB",
+      "LAR",
+      "TB"
+    ],
+    "games_played": 5
+  },
+  "LAR_TEN": {
+    "teams": [
+      "LAR",
+      "TEN"
+    ],
+    "wins": {
+      "LAR": 0,
+      "TEN": 2
+    },
+    "last_5": [
+      "TEN",
+      "TEN"
+    ],
+    "games_played": 2
+  },
+  "LAR_WAS": {
+    "teams": [
+      "LAR",
+      "WAS"
+    ],
+    "wins": {
+      "LAR": 5,
+      "WAS": 0
+    },
+    "last_5": [
+      "LAR",
+      "LAR",
+      "LAR",
+      "LAR",
+      "LAR"
+    ],
+    "games_played": 5
+  },
+  "LV_MIA": {
+    "teams": [
+      "LV",
+      "MIA"
+    ],
+    "wins": {
+      "LV": 1,
+      "MIA": 1
+    },
+    "last_5": [
+      "MIA",
+      "LV"
+    ],
+    "games_played": 2
+  },
+  "LV_MIN": {
+    "teams": [
+      "LV",
+      "MIN"
+    ],
+    "wins": {
+      "LV": 1,
+      "MIN": 1
+    },
+    "last_5": [
+      "LV",
+      "MIN"
+    ],
+    "games_played": 2
+  },
+  "LV_NE": {
+    "teams": [
+      "LV",
+      "NE"
+    ],
+    "wins": {
+      "LV": 0,
+      "NE": 1
+    },
+    "last_5": [
+      "NE"
+    ],
+    "games_played": 1
+  },
+  "LV_NO": {
+    "teams": [
+      "LV",
+      "NO"
+    ],
+    "wins": {
+      "LV": 1,
+      "NO": 2
+    },
+    "last_5": [
+      "NO",
+      "NO",
+      "LV"
+    ],
+    "games_played": 3
+  },
+  "LV_NYG": {
+    "teams": [
+      "LV",
+      "NYG"
+    ],
+    "wins": {
+      "LV": 1,
+      "NYG": 1
+    },
+    "last_5": [
+      "NYG",
+      "LV"
+    ],
+    "games_played": 2
+  },
+  "LV_NYJ": {
+    "teams": [
+      "LV",
+      "NYJ"
+    ],
+    "wins": {
+      "LV": 2,
+      "NYJ": 1
+    },
+    "last_5": [
+      "LV",
+      "LV",
+      "NYJ"
+    ],
+    "games_played": 3
+  },
+  "LV_PHI": {
+    "teams": [
+      "LV",
+      "PHI"
+    ],
+    "wins": {
+      "LV": 0,
+      "PHI": 1
+    },
+    "last_5": [
+      "PHI"
+    ],
+    "games_played": 1
+  },
+  "LV_PIT": {
+    "teams": [
+      "LV",
+      "PIT"
+    ],
+    "wins": {
+      "LV": 1,
+      "PIT": 1
+    },
+    "last_5": [
+      "LV",
+      "PIT"
+    ],
+    "games_played": 2
+  },
+  "LV_SEA": {
+    "teams": [
+      "LV",
+      "SEA"
+    ],
+    "wins": {
+      "LV": 2,
+      "SEA": 2
+    },
+    "last_5": [
+      "LV",
+      "LV",
+      "SEA",
+      "SEA"
+    ],
+    "games_played": 4
+  },
+  "LV_SF": {
+    "teams": [
+      "LV",
+      "SF"
+    ],
+    "wins": {
+      "LV": 0,
+      "SF": 2
+    },
+    "last_5": [
+      "SF",
+      "SF"
+    ],
+    "games_played": 2
+  },
+  "LV_TB": {
+    "teams": [
+      "LV",
+      "TB"
+    ],
+    "wins": {
+      "LV": 0,
+      "TB": 4
+    },
+    "last_5": [
+      "TB",
+      "TB",
+      "TB",
+      "TB"
+    ],
+    "games_played": 4
+  },
+  "LV_TEN": {
+    "teams": [
+      "LV",
+      "TEN"
+    ],
+    "wins": {
+      "LV": 1,
+      "TEN": 1
+    },
+    "last_5": [
+      "LV",
+      "TEN"
+    ],
+    "games_played": 2
+  },
+  "LV_WAS": {
+    "teams": [
+      "LV",
+      "WAS"
+    ],
+    "wins": {
+      "LV": 3,
+      "WAS": 1
+    },
+    "last_5": [
+      "LV",
+      "LV",
+      "WAS",
+      "LV"
+    ],
+    "games_played": 4
+  },
+  "MIA_MIN": {
+    "teams": [
+      "MIA",
+      "MIN"
+    ],
+    "wins": {
+      "MIA": 3,
+      "MIN": 2
+    },
+    "last_5": [
+      "MIN",
+      "MIA",
+      "MIA",
+      "MIA",
+      "MIN"
+    ],
+    "games_played": 5
+  },
+  "MIA_NE": {
+    "teams": [
+      "MIA",
+      "NE"
+    ],
+    "wins": {
+      "MIA": 5,
+      "NE": 2
+    },
+    "last_5": [
+      "MIA",
+      "MIA",
+      "MIA",
+      "MIA",
+      "MIA"
+    ],
+    "games_played": 7
+  },
+  "MIA_NO": {
+    "teams": [
+      "MIA",
+      "NO"
+    ],
+    "wins": {
+      "MIA": 3,
+      "NO": 1
+    },
+    "last_5": [
+      "MIA",
+      "NO",
+      "MIA",
+      "MIA"
+    ],
+    "games_played": 4
+  },
+  "MIA_NYG": {
+    "teams": [
+      "MIA",
+      "NYG"
+    ],
+    "wins": {
+      "MIA": 2,
+      "NYG": 1
+    },
+    "last_5": [
+      "MIA",
+      "NYG",
+      "MIA"
+    ],
+    "games_played": 3
+  },
+  "MIA_NYJ": {
+    "teams": [
+      "MIA",
+      "NYJ"
+    ],
+    "wins": {
+      "MIA": 5,
+      "NYJ": 2
+    },
+    "last_5": [
+      "MIA",
+      "NYJ",
+      "MIA",
+      "NYJ",
+      "MIA"
+    ],
+    "games_played": 7
+  },
+  "MIA_PHI": {
+    "teams": [
+      "MIA",
+      "PHI"
+    ],
+    "wins": {
+      "MIA": 2,
+      "PHI": 2
+    },
+    "last_5": [
+      "PHI",
+      "PHI",
+      "MIA",
+      "MIA"
+    ],
+    "games_played": 4
+  },
+  "MIA_PIT": {
+    "teams": [
+      "MIA",
+      "PIT"
+    ],
+    "wins": {
+      "MIA": 4,
+      "PIT": 1
+    },
+    "last_5": [
+      "MIA",
+      "MIA",
+      "MIA",
+      "PIT",
+      "MIA"
+    ],
+    "games_played": 5
+  },
+  "MIA_SEA": {
+    "teams": [
+      "MIA",
+      "SEA"
+    ],
+    "wins": {
+      "MIA": 1,
+      "SEA": 0
+    },
+    "last_5": [
+      "MIA"
+    ],
+    "games_played": 1
+  },
+  "MIA_SF": {
+    "teams": [
+      "MIA",
+      "SF"
+    ],
+    "wins": {
+      "MIA": 1,
+      "SF": 2
+    },
+    "last_5": [
+      "MIA",
+      "SF",
+      "SF"
+    ],
+    "games_played": 3
+  },
+  "MIA_TB": {
+    "teams": [
+      "MIA",
+      "TB"
+    ],
+    "wins": {
+      "MIA": 3,
+      "TB": 2
+    },
+    "last_5": [
+      "MIA",
+      "TB",
+      "MIA",
+      "TB",
+      "MIA"
+    ],
+    "games_played": 5
+  },
+  "MIA_TEN": {
+    "teams": [
+      "MIA",
+      "TEN"
+    ],
+    "wins": {
+      "MIA": 1,
+      "TEN": 2
+    },
+    "last_5": [
+      "TEN",
+      "MIA",
+      "TEN"
+    ],
+    "games_played": 3
+  },
+  "MIA_WAS": {
+    "teams": [
+      "MIA",
+      "WAS"
+    ],
+    "wins": {
+      "MIA": 3,
+      "WAS": 2
+    },
+    "last_5": [
+      "WAS",
+      "WAS",
+      "MIA",
+      "MIA",
+      "MIA"
+    ],
+    "games_played": 5
+  },
+  "MIN_NE": {
+    "teams": [
+      "MIN",
+      "NE"
+    ],
+    "wins": {
+      "MIN": 2,
+      "NE": 0
+    },
+    "last_5": [
+      "MIN",
+      "MIN"
+    ],
+    "games_played": 2
+  },
+  "MIN_NO": {
+    "teams": [
+      "MIN",
+      "NO"
+    ],
+    "wins": {
+      "MIN": 1,
+      "NO": 1
+    },
+    "last_5": [
+      "NO",
+      "MIN"
+    ],
+    "games_played": 2
+  },
+  "MIN_NYG": {
+    "teams": [
+      "MIN",
+      "NYG"
+    ],
+    "wins": {
+      "MIN": 3,
+      "NYG": 0
+    },
+    "last_5": [
+      "MIN",
+      "MIN",
+      "MIN"
+    ],
+    "games_played": 3
+  },
+  "MIN_NYJ": {
+    "teams": [
+      "MIN",
+      "NYJ"
+    ],
+    "wins": {
+      "MIN": 2,
+      "NYJ": 0
+    },
+    "last_5": [
+      "MIN",
+      "MIN"
+    ],
+    "games_played": 2
+  },
+  "MIN_PHI": {
+    "teams": [
+      "MIN",
+      "PHI"
+    ],
+    "wins": {
+      "MIN": 1,
+      "PHI": 2
+    },
+    "last_5": [
+      "PHI",
+      "MIN",
+      "PHI"
+    ],
+    "games_played": 3
+  },
+  "MIN_PIT": {
+    "teams": [
+      "MIN",
+      "PIT"
+    ],
+    "wins": {
+      "MIN": 1,
+      "PIT": 2
+    },
+    "last_5": [
+      "PIT",
+      "MIN",
+      "PIT"
+    ],
+    "games_played": 3
+  },
+  "MIN_SEA": {
+    "teams": [
+      "MIN",
+      "SEA"
+    ],
+    "wins": {
+      "MIN": 3,
+      "SEA": 0
+    },
+    "last_5": [
+      "MIN",
+      "MIN",
+      "MIN"
+    ],
+    "games_played": 3
+  },
+  "MIN_SF": {
+    "teams": [
+      "MIN",
+      "SF"
+    ],
+    "wins": {
+      "MIN": 2,
+      "SF": 2
+    },
+    "last_5": [
+      "MIN",
+      "SF",
+      "MIN",
+      "SF"
+    ],
+    "games_played": 4
+  },
+  "MIN_TB": {
+    "teams": [
+      "MIN",
+      "TB"
+    ],
+    "wins": {
+      "MIN": 1,
+      "TB": 1
+    },
+    "last_5": [
+      "TB",
+      "MIN"
+    ],
+    "games_played": 2
+  },
+  "MIN_TEN": {
+    "teams": [
+      "MIN",
+      "TEN"
+    ],
+    "wins": {
+      "MIN": 2,
+      "TEN": 1
+    },
+    "last_5": [
+      "TEN",
+      "MIN",
+      "MIN"
+    ],
+    "games_played": 3
+  },
+  "MIN_WAS": {
+    "teams": [
+      "MIN",
+      "WAS"
+    ],
+    "wins": {
+      "MIN": 3,
+      "WAS": 2
+    },
+    "last_5": [
+      "MIN",
+      "WAS",
+      "WAS",
+      "MIN",
+      "MIN"
+    ],
+    "games_played": 5
+  },
+  "NE_NO": {
+    "teams": [
+      "NE",
+      "NO"
+    ],
+    "wins": {
+      "NE": 2,
+      "NO": 1
+    },
+    "last_5": [
+      "NE",
+      "NE",
+      "NO"
+    ],
+    "games_played": 3
+  },
+  "NE_NYG": {
+    "teams": [
+      "NE",
+      "NYG"
+    ],
+    "wins": {
+      "NE": 3,
+      "NYG": 0
+    },
+    "last_5": [
+      "NE",
+      "NE",
+      "NE"
+    ],
+    "games_played": 3
+  },
+  "NE_NYJ": {
+    "teams": [
+      "NE",
+      "NYJ"
+    ],
+    "wins": {
+      "NE": 2,
+      "NYJ": 5
+    },
+    "last_5": [
+      "NE",
+      "NYJ",
+      "NYJ",
+      "NYJ",
+      "NYJ"
+    ],
+    "games_played": 7
+  },
+  "NE_PHI": {
+    "teams": [
+      "NE",
+      "PHI"
+    ],
+    "wins": {
+      "NE": 0,
+      "PHI": 4
+    },
+    "last_5": [
+      "PHI",
+      "PHI",
+      "PHI",
+      "PHI"
+    ],
+    "games_played": 4
+  },
+  "NE_PIT": {
+    "teams": [
+      "NE",
+      "PIT"
+    ],
+    "wins": {
+      "NE": 0,
+      "PIT": 3
+    },
+    "last_5": [
+      "PIT",
+      "PIT",
+      "PIT"
+    ],
+    "games_played": 3
+  },
+  "NE_SEA": {
+    "teams": [
+      "NE",
+      "SEA"
+    ],
+    "wins": {
+      "NE": 0,
+      "SEA": 2
+    },
+    "last_5": [
+      "SEA",
+      "SEA"
+    ],
+    "games_played": 2
+  },
+  "NE_SF": {
+    "teams": [
+      "NE",
+      "SF"
+    ],
+    "wins": {
+      "NE": 0,
+      "SF": 4
+    },
+    "last_5": [
+      "SF",
+      "SF",
+      "SF",
+      "SF"
+    ],
+    "games_played": 4
+  },
+  "NE_TB": {
+    "teams": [
+      "NE",
+      "TB"
+    ],
+    "wins": {
+      "NE": 2,
+      "TB": 1
+    },
+    "last_5": [
+      "NE",
+      "TB",
+      "NE"
+    ],
+    "games_played": 3
+  },
+  "NE_TEN": {
+    "teams": [
+      "NE",
+      "TEN"
+    ],
+    "wins": {
+      "NE": 0,
+      "TEN": 3
+    },
+    "last_5": [
+      "TEN",
+      "TEN",
+      "TEN"
+    ],
+    "games_played": 3
+  },
+  "NE_WAS": {
+    "teams": [
+      "NE",
+      "WAS"
+    ],
+    "wins": {
+      "NE": 1,
+      "WAS": 2
+    },
+    "last_5": [
+      "NE",
+      "WAS",
+      "WAS"
+    ],
+    "games_played": 3
+  },
+  "NO_NYG": {
+    "teams": [
+      "NO",
+      "NYG"
+    ],
+    "wins": {
+      "NO": 3,
+      "NYG": 0
+    },
+    "last_5": [
+      "NO",
+      "NO",
+      "NO"
+    ],
+    "games_played": 3
+  },
+  "NO_NYJ": {
+    "teams": [
+      "NO",
+      "NYJ"
+    ],
+    "wins": {
+      "NO": 1,
+      "NYJ": 2
+    },
+    "last_5": [
+      "NYJ",
+      "NO",
+      "NYJ"
+    ],
+    "games_played": 3
+  },
+  "NO_PHI": {
+    "teams": [
+      "NO",
+      "PHI"
+    ],
+    "wins": {
+      "NO": 1,
+      "PHI": 2
+    },
+    "last_5": [
+      "PHI",
+      "PHI",
+      "NO"
+    ],
+    "games_played": 3
+  },
+  "NO_PIT": {
+    "teams": [
+      "NO",
+      "PIT"
+    ],
+    "wins": {
+      "NO": 2,
+      "PIT": 2
+    },
+    "last_5": [
+      "NO",
+      "PIT",
+      "PIT",
+      "NO"
+    ],
+    "games_played": 4
+  },
+  "NO_SEA": {
+    "teams": [
+      "NO",
+      "SEA"
+    ],
+    "wins": {
+      "NO": 1,
+      "SEA": 2
+    },
+    "last_5": [
+      "SEA",
+      "NO",
+      "SEA"
+    ],
+    "games_played": 3
+  },
+  "NO_SF": {
+    "teams": [
+      "NO",
+      "SF"
+    ],
+    "wins": {
+      "NO": 2,
+      "SF": 3
+    },
+    "last_5": [
+      "NO",
+      "NO",
+      "SF",
+      "SF",
+      "SF"
+    ],
+    "games_played": 5
+  },
+  "NO_TB": {
+    "teams": [
+      "NO",
+      "TB"
+    ],
+    "wins": {
+      "NO": 4,
+      "TB": 3
+    },
+    "last_5": [
+      "TB",
+      "NO",
+      "TB",
+      "NO",
+      "TB"
+    ],
+    "games_played": 7
+  },
+  "NO_TEN": {
+    "teams": [
+      "NO",
+      "TEN"
+    ],
+    "wins": {
+      "NO": 2,
+      "TEN": 1
+    },
+    "last_5": [
+      "TEN",
+      "NO",
+      "NO"
+    ],
+    "games_played": 3
+  },
+  "NO_WAS": {
+    "teams": [
+      "NO",
+      "WAS"
+    ],
+    "wins": {
+      "NO": 0,
+      "WAS": 0
+    },
+    "last_5": [],
+    "games_played": 0
+  },
+  "NYG_NYJ": {
+    "teams": [
+      "NYG",
+      "NYJ"
+    ],
+    "wins": {
+      "NYG": 2,
+      "NYJ": 0
+    },
+    "last_5": [
+      "NYG",
+      "NYG"
+    ],
+    "games_played": 2
+  },
+  "NYG_PHI": {
+    "teams": [
+      "NYG",
+      "PHI"
+    ],
+    "wins": {
+      "NYG": 2,
+      "PHI": 5
+    },
+    "last_5": [
+      "PHI",
+      "NYG",
+      "PHI",
+      "PHI",
+      "NYG"
+    ],
+    "games_played": 7
+  },
+  "NYG_PIT": {
+    "teams": [
+      "NYG",
+      "PIT"
+    ],
+    "wins": {
+      "NYG": 1,
+      "PIT": 3
+    },
+    "last_5": [
+      "PIT",
+      "PIT",
+      "NYG",
+      "PIT"
+    ],
+    "games_played": 4
+  },
+  "NYG_SEA": {
+    "teams": [
+      "NYG",
+      "SEA"
+    ],
+    "wins": {
+      "NYG": 1,
+      "SEA": 3
+    },
+    "last_5": [
+      "SEA",
+      "SEA",
+      "NYG",
+      "SEA"
+    ],
+    "games_played": 4
+  },
+  "NYG_SF": {
+    "teams": [
+      "NYG",
+      "SF"
+    ],
+    "wins": {
+      "NYG": 1,
+      "SF": 5
+    },
+    "last_5": [
+      "SF",
+      "SF",
+      "SF",
+      "NYG",
+      "SF"
+    ],
+    "games_played": 6
+  },
+  "NYG_TB": {
+    "teams": [
+      "NYG",
+      "TB"
+    ],
+    "wins": {
+      "NYG": 0,
+      "TB": 3
+    },
+    "last_5": [
+      "TB",
+      "TB",
+      "TB"
+    ],
+    "games_played": 3
+  },
+  "NYG_TEN": {
+    "teams": [
+      "NYG",
+      "TEN"
+    ],
+    "wins": {
+      "NYG": 3,
+      "TEN": 2
+    },
+    "last_5": [
+      "TEN",
+      "TEN",
+      "NYG",
+      "NYG",
+      "NYG"
+    ],
+    "games_played": 5
+  },
+  "NYG_WAS": {
+    "teams": [
+      "NYG",
+      "WAS"
+    ],
+    "wins": {
+      "NYG": 4,
+      "WAS": 3
+    },
+    "last_5": [
+      "NYG",
+      "WAS",
+      "NYG",
+      "WAS",
+      "NYG"
+    ],
+    "games_played": 7
+  },
+  "NYJ_PHI": {
+    "teams": [
+      "NYJ",
+      "PHI"
+    ],
+    "wins": {
+      "NYJ": 0,
+      "PHI": 1
+    },
+    "last_5": [
+      "PHI"
+    ],
+    "games_played": 1
+  },
+  "NYJ_PIT": {
+    "teams": [
+      "NYJ",
+      "PIT"
+    ],
+    "wins": {
+      "NYJ": 2,
+      "PIT": 4
+    },
+    "last_5": [
+      "NYJ",
+      "PIT",
+      "PIT",
+      "NYJ",
+      "PIT"
+    ],
+    "games_played": 6
+  },
+  "NYJ_SEA": {
+    "teams": [
+      "NYJ",
+      "SEA"
+    ],
+    "wins": {
+      "NYJ": 1,
+      "SEA": 2
+    },
+    "last_5": [
+      "NYJ",
+      "SEA",
+      "SEA"
+    ],
+    "games_played": 3
+  },
+  "NYJ_SF": {
+    "teams": [
+      "NYJ",
+      "SF"
+    ],
+    "wins": {
+      "NYJ": 1,
+      "SF": 2
+    },
+    "last_5": [
+      "NYJ",
+      "SF",
+      "SF"
+    ],
+    "games_played": 3
+  },
+  "NYJ_TB": {
+    "teams": [
+      "NYJ",
+      "TB"
+    ],
+    "wins": {
+      "NYJ": 1,
+      "TB": 2
+    },
+    "last_5": [
+      "TB",
+      "TB",
+      "NYJ"
+    ],
+    "games_played": 3
+  },
+  "NYJ_TEN": {
+    "teams": [
+      "NYJ",
+      "TEN"
+    ],
+    "wins": {
+      "NYJ": 1,
+      "TEN": 2
+    },
+    "last_5": [
+      "TEN",
+      "NYJ",
+      "TEN"
+    ],
+    "games_played": 3
+  },
+  "NYJ_WAS": {
+    "teams": [
+      "NYJ",
+      "WAS"
+    ],
+    "wins": {
+      "NYJ": 2,
+      "WAS": 1
+    },
+    "last_5": [
+      "WAS",
+      "NYJ",
+      "NYJ"
+    ],
+    "games_played": 3
+  },
+  "PHI_PIT": {
+    "teams": [
+      "PHI",
+      "PIT"
+    ],
+    "wins": {
+      "PHI": 3,
+      "PIT": 2
+    },
+    "last_5": [
+      "PIT",
+      "PIT",
+      "PHI",
+      "PHI",
+      "PHI"
+    ],
+    "games_played": 5
+  },
+  "PHI_SEA": {
+    "teams": [
+      "PHI",
+      "SEA"
+    ],
+    "wins": {
+      "PHI": 4,
+      "SEA": 1
+    },
+    "last_5": [
+      "PHI",
+      "PHI",
+      "PHI",
+      "SEA",
+      "PHI"
+    ],
+    "games_played": 5
+  },
+  "PHI_SF": {
+    "teams": [
+      "PHI",
+      "SF"
+    ],
+    "wins": {
+      "PHI": 1,
+      "SF": 1
+    },
+    "last_5": [
+      "PHI",
+      "SF"
+    ],
+    "games_played": 2
+  },
+  "PHI_TB": {
+    "teams": [
+      "PHI",
+      "TB"
+    ],
+    "wins": {
+      "PHI": 3,
+      "TB": 0
+    },
+    "last_5": [
+      "PHI",
+      "PHI",
+      "PHI"
+    ],
+    "games_played": 3
+  },
+  "PHI_TEN": {
+    "teams": [
+      "PHI",
+      "TEN"
+    ],
+    "wins": {
+      "PHI": 2,
+      "TEN": 2
+    },
+    "last_5": [
+      "TEN",
+      "TEN",
+      "PHI",
+      "PHI"
+    ],
+    "games_played": 4
+  },
+  "PHI_WAS": {
+    "teams": [
+      "PHI",
+      "WAS"
+    ],
+    "wins": {
+      "PHI": 5,
+      "WAS": 2
+    },
+    "last_5": [
+      "PHI",
+      "PHI",
+      "PHI",
+      "WAS",
+      "WAS"
+    ],
+    "games_played": 7
+  },
+  "PIT_SEA": {
+    "teams": [
+      "PIT",
+      "SEA"
+    ],
+    "wins": {
+      "PIT": 1,
+      "SEA": 3
+    },
+    "last_5": [
+      "SEA",
+      "SEA",
+      "PIT",
+      "SEA"
+    ],
+    "games_played": 4
+  },
+  "PIT_SF": {
+    "teams": [
+      "PIT",
+      "SF"
+    ],
+    "wins": {
+      "PIT": 2,
+      "SF": 2
+    },
+    "last_5": [
+      "SF",
+      "PIT",
+      "SF",
+      "PIT"
+    ],
+    "games_played": 4
+  },
+  "PIT_TB": {
+    "teams": [
+      "PIT",
+      "TB"
+    ],
+    "wins": {
+      "PIT": 3,
+      "TB": 0
+    },
+    "last_5": [
+      "PIT",
+      "PIT",
+      "PIT"
+    ],
+    "games_played": 3
+  },
+  "PIT_TEN": {
+    "teams": [
+      "PIT",
+      "TEN"
+    ],
+    "wins": {
+      "PIT": 1,
+      "TEN": 1
+    },
+    "last_5": [
+      "PIT",
+      "TEN"
+    ],
+    "games_played": 2
+  },
+  "PIT_WAS": {
+    "teams": [
+      "PIT",
+      "WAS"
+    ],
+    "wins": {
+      "PIT": 1,
+      "WAS": 1
+    },
+    "last_5": [
+      "WAS",
+      "PIT"
+    ],
+    "games_played": 2
+  },
+  "SEA_SF": {
+    "teams": [
+      "SEA",
+      "SF"
+    ],
+    "wins": {
+      "SEA": 1,
+      "SF": 6
+    },
+    "last_5": [
+      "SF",
+      "SF",
+      "SF",
+      "SF",
+      "SEA"
+    ],
+    "games_played": 7
+  },
+  "SEA_TB": {
+    "teams": [
+      "SEA",
+      "TB"
+    ],
+    "wins": {
+      "SEA": 2,
+      "TB": 3
+    },
+    "last_5": [
+      "TB",
+      "SEA",
+      "SEA",
+      "TB",
+      "TB"
+    ],
+    "games_played": 5
+  },
+  "SEA_TEN": {
+    "teams": [
+      "SEA",
+      "TEN"
+    ],
+    "wins": {
+      "SEA": 3,
+      "TEN": 0
+    },
+    "last_5": [
+      "SEA",
+      "SEA",
+      "SEA"
+    ],
+    "games_played": 3
+  },
+  "SEA_WAS": {
+    "teams": [
+      "SEA",
+      "WAS"
+    ],
+    "wins": {
+      "SEA": 3,
+      "WAS": 1
+    },
+    "last_5": [
+      "SEA",
+      "SEA",
+      "WAS",
+      "SEA"
+    ],
+    "games_played": 4
+  },
+  "SF_TB": {
+    "teams": [
+      "SF",
+      "TB"
+    ],
+    "wins": {
+      "SF": 4,
+      "TB": 0
+    },
+    "last_5": [
+      "SF",
+      "SF",
+      "SF",
+      "SF"
+    ],
+    "games_played": 4
+  },
+  "SF_TEN": {
+    "teams": [
+      "SF",
+      "TEN"
+    ],
+    "wins": {
+      "SF": 5,
+      "TEN": 0
+    },
+    "last_5": [
+      "SF",
+      "SF",
+      "SF",
+      "SF",
+      "SF"
+    ],
+    "games_played": 5
+  },
+  "SF_WAS": {
+    "teams": [
+      "SF",
+      "WAS"
+    ],
+    "wins": {
+      "SF": 3,
+      "WAS": 0
+    },
+    "last_5": [
+      "SF",
+      "SF",
+      "SF"
+    ],
+    "games_played": 3
+  },
+  "TB_TEN": {
+    "teams": [
+      "TB",
+      "TEN"
+    ],
+    "wins": {
+      "TB": 3,
+      "TEN": 1
+    },
+    "last_5": [
+      "TB",
+      "TB",
+      "TEN",
+      "TB"
+    ],
+    "games_played": 4
+  },
+  "TB_WAS": {
+    "teams": [
+      "TB",
+      "WAS"
+    ],
+    "wins": {
+      "TB": 1,
+      "WAS": 1
+    },
+    "last_5": [
+      "WAS",
+      "TB"
+    ],
+    "games_played": 2
+  },
+  "TEN_WAS": {
+    "teams": [
+      "TEN",
+      "WAS"
+    ],
+    "wins": {
+      "TEN": 2,
+      "WAS": 2
+    },
+    "last_5": [
+      "WAS",
+      "WAS",
+      "TEN",
+      "TEN"
+    ],
+    "games_played": 4
+  }
+}
